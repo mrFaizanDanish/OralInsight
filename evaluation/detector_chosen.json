@@ -1,0 +1,23 @@
+{
+ "chosen": "yolo11s_seg_960_official",
+ "tune_scores": {
+  "original": 95.03,
+  "yolo11s_full": 95.4,
+  "yolo11s_960_official": 95.53,
+  "yolo11s_seg_960_official": 95.66
+ },
+ "test": {
+  "teeth": 4208,
+  "numbered_right": 3937,
+  "found": 4164,
+  "found_%": 98.95,
+  "missed_%": 1.05,
+  "numbered_right_of_found_%": 94.55,
+  "found_and_numbered_right_%": 93.56,
+  "wrong_arch": 3,
+  "off_by_one": 223,
+  "other_wrong": 1,
+  "false_boxes": 70
+ },
+ "imgsz": 960
+}

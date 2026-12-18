@@ -1,0 +1,7 @@
+*.bat  text eol=crlf
+*.sh   text eol=lf
+*.pt binary
+*.onnx binary
+*.wasm binary
+*.pkl binary
+*.npz binary

@@ -1,0 +1,15 @@
+# Only for training the models again, for the tests and for building the website version.
+# The app itself needs requirements.txt alone, and no graphics card.
+#
+# Training needs an NVIDIA graphics card (made on an RTX 5050 with 8 GB). Install the CUDA version of PyTorch first:
+#     pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu130
+-r requirements.txt
+opencv-python==5.1.0.95
+scipy==1.18.1
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxscript==0.7.2
+onnxslim==0.1.100
+playwright==1.66.0
+httpx==0.29.0
+PyYAML==6.0.5

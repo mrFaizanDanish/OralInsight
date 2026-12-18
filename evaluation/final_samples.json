@@ -1,0 +1,140 @@
+{
+ "head": [
+  "Photo",
+  "Teeth, before",
+  "Teeth, after",
+  "Missing, before",
+  "Missing, after",
+  "Decayed, before",
+  "Decayed, after"
+ ],
+ "rows": [
+  [
+   "01_crown.jpg",
+   12,
+   12,
+   "45, 46",
+   "35, 36",
+   7,
+   4
+  ],
+  [
+   "02_filling.jpg",
+   13,
+   14,
+   "none",
+   "none",
+   3,
+   4
+  ],
+  [
+   "03_decay.jpg",
+   28,
+   28,
+   "none",
+   "none",
+   3,
+   1
+  ],
+  [
+   "04_decay_and_filling.jpg",
+   12,
+   14,
+   "none",
+   "none",
+   1,
+   1
+  ],
+  [
+   "05_front_view.jpg",
+   25,
+   25,
+   "none",
+   "none",
+   0,
+   0
+  ],
+  [
+   "06_left_side.jpg",
+   20,
+   20,
+   "none",
+   "none",
+   0,
+   0
+  ],
+  [
+   "07_right_side.jpg",
+   12,
+   13,
+   "15",
+   "15",
+   0,
+   0
+  ],
+  [
+   "08_upper_teeth_from_below.jpg",
+   14,
+   14,
+   "none",
+   "none",
+   6,
+   2
+  ],
+  [
+   "09_lower_teeth_from_above.jpg",
+   14,
+   14,
+   "none",
+   "none",
+   2,
+   1
+  ],
+  [
+   "10_case_retractors_frontal.jpg",
+   27,
+   26,
+   "none",
+   "none",
+   0,
+   0
+  ],
+  [
+   "11_case_no_retractors_frontal.jpg",
+   21,
+   22,
+   "none",
+   "none",
+   0,
+   0
+  ],
+  [
+   "12_case_retractors_left_lateral.jpg",
+   15,
+   15,
+   "none",
+   "none",
+   1,
+   0
+  ],
+  [
+   "13_case_retractors_maxillary_occlusal.jpg",
+   12,
+   13,
+   "none",
+   "none",
+   1,
+   1
+  ],
+  [
+   "14_case_retractors_mandibular.jpg",
+   14,
+   14,
+   "none",
+   "none",
+   5,
+   5
+  ]
+ ],
+ "note": "These photos have no dentist's labels. The table shows what changed and not what is right."
+}

@@ -1,0 +1,31 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# training data and training runs: patient photos never belong in the repository
+OralInsight_archive/
+datasets/
+data/
+training_runs/
+pretrained/
+external_data/
+sample_photos/
+test_photos_extra/
+
+# built files: put these into a GitHub "Release" instead
+*.zip
+*.7z
+*.tar.xz
+*.exe
+site/
+standalone/
+
+# system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,35 @@
+{
+ "held_out_with_the_rule": {
+  "tune": {
+   "teeth": 3822,
+   "missed_%": 1.36,
+   "found_and_numbered_right_%": 95.66,
+   "wrong_arch": 0,
+   "off_by_one": 114,
+   "false_boxes": 61
+  },
+  "test": {
+   "teeth": 4208,
+   "missed_%": 1.05,
+   "found_and_numbered_right_%": 93.56,
+   "wrong_arch": 3,
+   "off_by_one": 223,
+   "false_boxes": 70
+  }
+ },
+ "case_photos": {
+  "photos": 1020,
+  "before": {
+   "photos_with_left_and_right_mixed": 148,
+   "gaps_offered": 1120,
+   "photos_with_a_gap": 225
+  },
+  "after": {
+   "photos_with_left_and_right_mixed": 28,
+   "gaps_offered": 23,
+   "photos_with_a_gap": 18
+  },
+  "case_labels_with_a_missing_tooth": 27,
+  "note": "Case photos have no checked tooth numbers; these counts show consistency, not accuracy."
+ }
+}

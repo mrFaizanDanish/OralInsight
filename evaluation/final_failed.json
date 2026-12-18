@@ -1,0 +1,55 @@
+{
+ "head": [
+  "What was tried",
+  "Result (tune patients)",
+  "Decision"
+ ],
+ "rows": [
+  [
+   "Detector looks once at 960 pixels",
+   "Right numbers on damaged clinic photos 76.6 %, against about 81 % with two looks",
+   "Two looks (640 and 960) joined"
+  ],
+  [
+   "Detector looks at smaller sizes for photos stored small (512 and 360 pixels)",
+   "Never better than 640 and 960: 95.3 % against 95.5 % (IOP, 512 pixels), 80.4 % against 81.2 % (clinic)",
+   "Not used"
+  ],
+  [
+   "Detector looks at 1280 instead of 960 pixels",
+   "Normal photos 95.82 % in both (IOP), 79.2 % against 80.5 % (clinic); strongly compressed photos 90.1 % against 92.8 % (IOP), 84.5 % against 83.6 % (clinic). The detector was trained at 960 pixels",
+   "960 stays; it is also faster"
+  ],
+  [
+   "The whole-photo model says whether the upper or the lower jaw is shown",
+   "Right on 69 of 86 IOP photos and on 34 of 89 clinic photos",
+   "Not used; the detector's own numbers decide"
+  ],
+  [
+   "Every single tooth with a number of the other jaw gets the number of its neighbours",
+   "Right numbers fell from 96.18 % to 95.94 % (IOP), missed gaps rose from 3 to 6 of 11",
+   "Only in photos that show one jaw"
+  ],
+  [
+   "A missing tooth is offered only when the centres are 1.6 tooth widths apart",
+   "Missed 4 of 11 real gaps on clean IOP photos; 1.5 misses 3, with one more false gap",
+   "1.5"
+  ],
+  [
+   "Left and right decided from the features of the whole-photo model",
+   "1 to 3 of 86 reversed tune photos stayed on the wrong side, and direct photos of smiling mouths from the internet were turned round",
+   "Replaced by the detector's own description of the photo: 0 of 86 wrong, and the direct smiling photos stay as they are"
+  ],
+  [
+   "The left/right helper trained on clean photos only",
+   "On small, strongly compressed copies of the tune photos only 51.5 % right numbers: many side photos stayed on the wrong side",
+   "Trained again with damaged copies and 2,802 ordinary photos: 81.1 %"
+  ],
+  [
+   "A cavity score on a strongly worn tooth without signs of decay does not count as decay",
+   "Would change 5 of 7,596 teeth of the dev and select patients (none labelled as decayed) and 3 of 2,476 test teeth, of which 2 are labelled as a cavity",
+   "Not used: too few examples, and wrong for 2 of the 3"
+  ]
+ ],
+ "note": "All trials were judged on the tune patients and on internet photos already seen. The detector and the rules for the numbers were not changed after the first run on the test patients, but the left/right helper was changed three times. The clean test photos were therefore run four times: 92.30 %, 92.80 %, 91.80 % and again 92.30 % right numbers. The last run counts. The second change was made after weak results on small compressed photos had been seen in the tune and in the test patients, so the test numbers for such photos are not fully independent."
+}

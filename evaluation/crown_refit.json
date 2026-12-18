@@ -1,0 +1,104 @@
+{
+ "original_model": {
+  "select": {
+   "cutoff": 0.6,
+   "crowns": 24,
+   "TP": 16,
+   "FP": 12,
+   "FN": 8,
+   "TN": 1100,
+   "sensitivity_recall": 0.667,
+   "specificity": 0.989,
+   "precision": 0.571,
+   "average_precision": 0.633,
+   "AUROC": 0.974,
+   "other_source_teeth": 1959,
+   "other_source_teeth_flagged_%": 6.58
+  },
+  "test": {
+   "cutoff": 0.6,
+   "crowns": 9,
+   "TP": 7,
+   "FP": 8,
+   "FN": 2,
+   "TN": 621,
+   "sensitivity_recall": 0.778,
+   "specificity": 0.987,
+   "precision": 0.467,
+   "average_precision": 0.585,
+   "AUROC": 0.989,
+   "other_source_teeth": 1838,
+   "other_source_teeth_flagged_%": 5.71
+  }
+ },
+ "before_refit": {
+  "select": {
+   "cutoff": 0.304,
+   "crowns": 24,
+   "TP": 18,
+   "FP": 13,
+   "FN": 6,
+   "TN": 1099,
+   "sensitivity_recall": 0.75,
+   "specificity": 0.988,
+   "precision": 0.581,
+   "average_precision": 0.669,
+   "AUROC": 0.974,
+   "other_source_teeth": 1959,
+   "other_source_teeth_flagged_%": 11.08
+  },
+  "test": {
+   "cutoff": 0.304,
+   "crowns": 9,
+   "TP": 7,
+   "FP": 8,
+   "FN": 2,
+   "TN": 621,
+   "sensitivity_recall": 0.778,
+   "specificity": 0.987,
+   "precision": 0.467,
+   "average_precision": 0.612,
+   "AUROC": 0.99,
+   "other_source_teeth": 1838,
+   "other_source_teeth_flagged_%": 9.63
+  }
+ },
+ "after_refit": {
+  "select": {
+   "cutoff": 0.155,
+   "crowns": 24,
+   "TP": 17,
+   "FP": 13,
+   "FN": 7,
+   "TN": 1099,
+   "sensitivity_recall": 0.708,
+   "specificity": 0.988,
+   "precision": 0.567,
+   "average_precision": 0.673,
+   "AUROC": 0.955,
+   "other_source_teeth": 1959,
+   "other_source_teeth_flagged_%": 0.51
+  },
+  "test": {
+   "cutoff": 0.155,
+   "crowns": 9,
+   "TP": 8,
+   "FP": 8,
+   "FN": 1,
+   "TN": 621,
+   "sensitivity_recall": 0.889,
+   "specificity": 0.987,
+   "precision": 0.5,
+   "average_precision": 0.584,
+   "AUROC": 0.964,
+   "other_source_teeth": 1838,
+   "other_source_teeth_flagged_%": 0.16
+  }
+ },
+ "decision": {
+  "rule": "Keep the refit if, on the select patients, it at least halves the share of other-source teeth flagged as crowned and its average precision on AlphaDent teeth is not more than 0.02 lower.",
+  "kept": true,
+  "crown_cutoff": 0.155,
+  "note": "Teeth of the other sources carry no crown labels; they were assumed crown-free for the refit. Their flagged share is therefore not a measured false-alarm rate, only an upper indication."
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "lesion_model_in_use": "average",
+ "before": {
+  "cases_scored_computer_labelled": 972,
+  "cases_scored_dentist": 8,
+  "Tooth_Status": {
+   "computer_labelled_balanced_accuracy": 0.336,
+   "computer_labelled_exact": 0.644,
+   "dentist_exact": "3/8"
+  },
+  "Remaining_Structure": {
+   "computer_labelled_balanced_accuracy": 0.63,
+   "computer_labelled_exact": 0.714,
+   "dentist_exact": "3/8"
+  },
+  "Cusp_Involvement": {
+   "computer_labelled_balanced_accuracy": 0.81,
+   "computer_labelled_exact": 0.888,
+   "dentist_exact": "6/8"
+  },
+  "Crack_Lines": {
+   "computer_labelled_balanced_accuracy": 0.497,
+   "computer_labelled_exact": 0.99,
+   "dentist_exact": "8/8"
+  },
+  "Arch": {
+   "computer_labelled_balanced_accuracy": 1.0,
+   "computer_labelled_exact": 1.0,
+   "dentist_exact": "8/8"
+  },
+  "Tooth_Type": {
+   "computer_labelled_balanced_accuracy": 1.0,
+   "computer_labelled_exact": 1.0,
+   "dentist_exact": "8/8"
+  },
+  "Esthetic_Concern": {
+   "computer_labelled_balanced_accuracy": 0.659,
+   "computer_labelled_exact": 0.829,
+   "dentist_exact": "7/8"
+  },
+  "status_given_to_the_labelled_tooth": {
+   "Carious": 367,
+   "Crowned": 99,
+   "Restored": 29,
+   "Sound": 485
+  },
+  "status_in_the_case_labels": {
+   "Carious": 270,
+   "Crowned": 2,
+   "Restored": 5,
+   "Root remnant": 2,
+   "Sound": 701
+  },
+  "times_set_automatically": {
+   "Very low": 0,
+   "Root remnant": 0,
+   "Low": 33,
+   "Medium": 275
+  }
+ },
+ "after": {
+  "cases_scored_computer_labelled": 972,
+  "cases_scored_dentist": 11,
+  "Tooth_Status": {
+   "computer_labelled_balanced_accuracy": 0.354,
+   "computer_labelled_exact": 0.717,
+   "dentist_exact": "5/11"
+  },
+  "Remaining_Structure": {
+   "computer_labelled_balanced_accuracy": 0.444,
+   "computer_labelled_exact": 0.841,
+   "dentist_exact": "4/11"
+  },
+  "Cusp_Involvement": {
+   "computer_labelled_balanced_accuracy": 0.769,
+   "computer_labelled_exact": 0.848,
+   "dentist_exact": "6/11"
+  },
+  "Crack_Lines": {
+   "computer_labelled_balanced_accuracy": 0.494,
+   "computer_labelled_exact": 0.984,
+   "dentist_exact": "10/11"
+  },
+  "Arch": {
+   "computer_labelled_balanced_accuracy": 1.0,
+   "computer_labelled_exact": 1.0,
+   "dentist_exact": "11/11"
+  },
+  "Tooth_Type": {
+   "computer_labelled_balanced_accuracy": 1.0,
+   "computer_labelled_exact": 1.0,
+   "dentist_exact": "11/11"
+  },
+  "Esthetic_Concern": {
+   "computer_labelled_balanced_accuracy": 0.607,
+   "computer_labelled_exact": 0.812,
+   "dentist_exact": "10/11"
+  },
+  "status_given_to_the_labelled_tooth": {
+   "Carious": 351,
+   "Crowned": 4,
+   "Restored": 33,
+   "Root remnant": 4,
+   "Sound": 591
+  },
+  "status_in_the_case_labels": {
+   "Carious": 271,
+   "Crowned": 2,
+   "Restored": 7,
+   "Root remnant": 3,
+   "Sound": 700
+  },
+  "times_set_automatically": {
+   "Very low": 8,
+   "Root remnant": 4,
+   "Low": 34,
+   "Medium": 111
+  }
+ },
+ "note": "Case labels are computer-made except 20 dentist cases; 324 case photos are also lesion-model training photos. Use these numbers as an indication, not as validation."
+}

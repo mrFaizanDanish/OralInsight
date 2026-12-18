@@ -1,0 +1,118 @@
+{
+ "original": {
+  "tune": {
+   "teeth": 3822,
+   "numbered_right": 3632,
+   "found": 3761,
+   "found_%": 98.4,
+   "missed_%": 1.6,
+   "numbered_right_of_found_%": 96.57,
+   "found_and_numbered_right_%": 95.03,
+   "wrong_arch": 0,
+   "off_by_one": 129,
+   "other_wrong": 0,
+   "false_boxes": 47
+  },
+  "test": {
+   "teeth": 4208,
+   "numbered_right": 3912,
+   "found": 4152,
+   "found_%": 98.67,
+   "missed_%": 1.33,
+   "numbered_right_of_found_%": 94.22,
+   "found_and_numbered_right_%": 92.97,
+   "wrong_arch": 3,
+   "off_by_one": 236,
+   "other_wrong": 1,
+   "false_boxes": 73
+  },
+  "imgsz": 640
+ },
+ "yolo11s_full": {
+  "tune": {
+   "teeth": 3822,
+   "numbered_right": 3646,
+   "found": 3762,
+   "found_%": 98.43,
+   "missed_%": 1.57,
+   "numbered_right_of_found_%": 96.92,
+   "found_and_numbered_right_%": 95.4,
+   "wrong_arch": 0,
+   "off_by_one": 115,
+   "other_wrong": 1,
+   "false_boxes": 41
+  },
+  "test": {
+   "teeth": 4208,
+   "numbered_right": 3949,
+   "found": 4155,
+   "found_%": 98.74,
+   "missed_%": 1.26,
+   "numbered_right_of_found_%": 95.04,
+   "found_and_numbered_right_%": 93.85,
+   "wrong_arch": 4,
+   "off_by_one": 201,
+   "other_wrong": 1,
+   "false_boxes": 74
+  },
+  "imgsz": 640
+ },
+ "yolo11s_960_official": {
+  "tune": {
+   "teeth": 3822,
+   "numbered_right": 3651,
+   "found": 3775,
+   "found_%": 98.77,
+   "missed_%": 1.23,
+   "numbered_right_of_found_%": 96.72,
+   "found_and_numbered_right_%": 95.53,
+   "wrong_arch": 0,
+   "off_by_one": 124,
+   "other_wrong": 0,
+   "false_boxes": 55
+  },
+  "test": {
+   "teeth": 4208,
+   "numbered_right": 3938,
+   "found": 4161,
+   "found_%": 98.88,
+   "missed_%": 1.12,
+   "numbered_right_of_found_%": 94.64,
+   "found_and_numbered_right_%": 93.58,
+   "wrong_arch": 2,
+   "off_by_one": 220,
+   "other_wrong": 1,
+   "false_boxes": 76
+  },
+  "imgsz": 960
+ },
+ "yolo11s_seg_960_official": {
+  "tune": {
+   "teeth": 3822,
+   "numbered_right": 3656,
+   "found": 3770,
+   "found_%": 98.64,
+   "missed_%": 1.36,
+   "numbered_right_of_found_%": 96.98,
+   "found_and_numbered_right_%": 95.66,
+   "wrong_arch": 0,
+   "off_by_one": 114,
+   "other_wrong": 0,
+   "false_boxes": 61
+  },
+  "test": {
+   "teeth": 4208,
+   "numbered_right": 3937,
+   "found": 4164,
+   "found_%": 98.95,
+   "missed_%": 1.05,
+   "numbered_right_of_found_%": 94.55,
+   "found_and_numbered_right_%": 93.56,
+   "wrong_arch": 3,
+   "off_by_one": 223,
+   "other_wrong": 1,
+   "false_boxes": 70
+  },
+  "imgsz": 960
+ }
+}

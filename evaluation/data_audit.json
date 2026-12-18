@@ -1,0 +1,86 @@
+{
+ "lesion_crops": {
+  "rows": 128179,
+  "by_source": {
+   "zenodo_neg": 57881,
+   "zenodo": 29348,
+   "dentalai": 17352,
+   "alphadent": 17077,
+   "dentalai_gt": 6521
+  },
+  "unreadable_images": 0,
+  "repeated_file_paths": 0,
+  "exact_duplicate_images": 348,
+  "duplicate_sets_on_both_sides_of_the_split": 54,
+  "duplicate_sets_with_conflicting_caries_label": 23,
+  "patients_in_both_train_and_held_out": 0,
+  "train_positives": {
+   "caries": 10643,
+   "cavity": 1495,
+   "crack": 155,
+   "filling": 1512,
+   "crown": 421
+  },
+  "train_known_negatives": {
+   "caries": 111965,
+   "cavity": 20649,
+   "crack": 21989,
+   "filling": 13791,
+   "crown": 14882
+  }
+ },
+ "lesion_held_out_split": {
+  "tune": {
+   "crops": 3095,
+   "patients": 156,
+   "caries": 445,
+   "cavity": 25,
+   "crack": 7,
+   "filling": 193,
+   "crown": 24
+  },
+  "test": {
+   "crops": 2476,
+   "patients": 147,
+   "caries": 358,
+   "cavity": 21,
+   "crack": 5,
+   "filling": 51,
+   "crown": 9
+  }
+ },
+ "detector_photos": {
+  "photos": 4705,
+  "unreadable_images": 0,
+  "exact_duplicate_images": 0,
+  "photos_without_labels": 0,
+  "boxes_out_of_range": 0,
+  "train_patients": 902,
+  "held_out_patients": 91,
+  "patients_in_both_train_and_held_out": 0,
+  "held_out_tune_test_patients": {
+   "tune": 43,
+   "test": 48
+  },
+  "boxes_of_rarest_teeth": {
+   "18": 190,
+   "28": 194,
+   "38": 259,
+   "48": 261
+  },
+  "boxes_of_most_common_teeth": {
+   "11": 3733,
+   "21": 3699
+  }
+ },
+ "case_photos": {
+  "cases": 1020,
+  "by_source": {
+   "ai": 1000,
+   "doctor": 20
+  },
+  "case_photos_also_in_lesion_training_data": 324,
+  "case_photos_in_lesion_held_out_data": 17,
+  "note": "Case-level scores of the lesion-based findings are optimistic for the overlapping photos."
+ }
+}

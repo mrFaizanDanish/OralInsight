@@ -1,0 +1,54 @@
+{
+ "app": "OralInsight_v2",
+ "detector": "the app's own",
+ "every": 1,
+ "device": "cuda",
+ "scores": {
+  "tune": {
+   "clean": {
+    "found_and_numbered_right_%": 95.6,
+    "found_%": 98.64,
+    "numbered_right_of_found_%": 96.92,
+    "photos": 215,
+    "photos_without_any_tooth": 0,
+    "teeth": 3822,
+    "found": 3770,
+    "right": 3654,
+    "off_by_one": 115,
+    "wrong_side_same_tooth": 0,
+    "wrong_arch": 0,
+    "other_wrong": 1,
+    "false_boxes": 60,
+    "real_gaps": 11,
+    "missed_gaps": 4,
+    "offered_gaps": 8,
+    "right_number_gaps": 8,
+    "false_gaps": 0
+   }
+  },
+  "test": {
+   "clean": {
+    "found_and_numbered_right_%": 93.61,
+    "found_%": 98.98,
+    "numbered_right_of_found_%": 94.57,
+    "photos": 240,
+    "photos_without_any_tooth": 0,
+    "teeth": 4208,
+    "found": 4165,
+    "right": 3939,
+    "off_by_one": 214,
+    "wrong_side_same_tooth": 5,
+    "wrong_arch": 3,
+    "other_wrong": 4,
+    "false_boxes": 70,
+    "real_gaps": 16,
+    "missed_gaps": 6,
+    "offered_gaps": 23,
+    "right_number_gaps": 14,
+    "false_gaps": 10
+   }
+  }
+ },
+ "labels": "IOP-Compass, 91 held-out patients (datasets/teeth_iop_seg, val)",
+ "seconds": 27
+}

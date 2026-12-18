@@ -1,0 +1,45 @@
+{
+ "logistic regression (as before)": {
+  "computer_labelled_5fold_accuracy": 0.952,
+  "dentist_cases_leave_one_out": "17/20"
+ },
+ "logistic regression, dentist cases x25": {
+  "computer_labelled_5fold_accuracy": 0.953,
+  "dentist_cases_leave_one_out": "16/20"
+ },
+ "decision tree, dentist cases x25": {
+  "computer_labelled_5fold_accuracy": 0.951,
+  "dentist_cases_leave_one_out": "15/20"
+ },
+ "random forest": {
+  "computer_labelled_5fold_accuracy": 0.952,
+  "dentist_cases_leave_one_out": "13/20"
+ },
+ "random forest, dentist cases x25": {
+  "computer_labelled_5fold_accuracy": 0.952,
+  "dentist_cases_leave_one_out": "14/20"
+ },
+ "gradient boosting, dentist cases x25": {
+  "computer_labelled_5fold_accuracy": 0.952,
+  "dentist_cases_leave_one_out": "15/20"
+ },
+ "clinical rules": {
+  "computer_labelled_agreement": 0.951,
+  "dentist_cases_agreement": "20/20",
+  "note": "Rules were written with the dentist cases in view: 20/20 is consistency, not independent validation. Agreement with the computer-made labels is independent of the rules but those labels are not dentist-verified."
+ },
+ "rules_vs_computer_labels_disagreements": {
+  "No treatment -> rules say Veneer": 19,
+  "Veneer -> rules say Composite restoration": 8,
+  "Dental bridge -> rules say Implant-supported crown": 7,
+  "Inlay -> rules say Composite restoration": 4,
+  "Denture -> rules say Implant-supported crown": 2,
+  "Composite restoration -> rules say Inlay": 2,
+  "No treatment -> rules say Onlay": 2,
+  "Composite restoration -> rules say No treatment": 1,
+  "Crown -> rules say Onlay": 1,
+  "Crown -> rules say Composite restoration": 1,
+  "Inlay -> rules say No treatment": 1,
+  "Crown -> rules say Post-and-core with crown": 1
+ }
+}

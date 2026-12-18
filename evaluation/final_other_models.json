@@ -1,0 +1,61 @@
+{
+ "head": [
+  "Model",
+  "Licence",
+  "Teeth found",
+  "Numbered right",
+  "Used"
+ ],
+ "rows": [
+  [
+   "Version 2 of this project",
+   "-",
+   "98.98%",
+   "93.61%",
+   "replaced"
+  ],
+  [
+   "This version",
+   "-",
+   "99.14%",
+   "92.3%",
+   "**yes**"
+  ],
+  [
+   "[TLNM](https://github.com/h4ppy0wl/teeth_localization_and_numbering), Mask R-CNN, University of Oulu",
+   "MIT",
+   "71.53%",
+   "58.79%",
+   "no"
+  ],
+  [
+   "[FDI_Intraoral](https://huggingface.co/Frallex/FDI_Intraoral), YOLO26x",
+   "none given; the file names AGPL-3.0",
+   "77.9%",
+   "31.96%",
+   "no"
+  ],
+  [
+   "[SegmentAnyTooth](https://github.com/thangngoc89/SegmentAnyTooth)",
+   "weights only with a signed form",
+   "not tested",
+   "not tested",
+   "no"
+  ],
+  [
+   "[IOP-Compass](https://github.com/AImageLab-zip/IOP-Compass), Mask R-CNN",
+   "weights only on request",
+   "not tested",
+   "not tested",
+   "no"
+  ],
+  [
+   "[Tooth-level caries pipeline](https://github.com/leoaranguiz/tooth-level-caries-pipeline), SegFormer",
+   "weights not published",
+   "not tested",
+   "not tested",
+   "no"
+  ]
+ ],
+ "note": "All were run on the same 240 undamaged test photographs of IOP-Compass, with the same scoring. The published models were tried on the photographs as stored and with the side views turned round, with and without the rules of version 2 (the YOLO model only with them); the better way on the tune patients is shown. TLNM knows no wisdom teeth, which are 48 of the 4208 labelled teeth. Both models were made from other photographs than IOP-Compass, which makes this test harder for them. FDI_Intraoral was not tested on the clinic photographs, because it comes from that same collection and may have been trained on them."
+}

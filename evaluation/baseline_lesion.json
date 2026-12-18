@@ -1,0 +1,2842 @@
+{
+ "app": "OralInsight_v2",
+ "cutoffs": {
+  "caries": 0.737,
+  "cavity": 0.651,
+  "filling": 0.42,
+  "crown": 0.155,
+  "crack": 0.322
+ },
+ "select": {
+  "clean": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 318,
+     "FP": 153,
+     "FN": 127,
+     "TN": 2497,
+     "sensitivity_recall": 0.715,
+     "specificity": 0.942,
+     "precision": 0.675,
+     "F1": 0.694,
+     "AUROC": 0.945,
+     "average_precision": 0.787
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 21,
+     "FP": 15,
+     "FN": 4,
+     "TN": 864,
+     "sensitivity_recall": 0.84,
+     "specificity": 0.983,
+     "precision": 0.583,
+     "F1": 0.689,
+     "AUROC": 0.993,
+     "average_precision": 0.851
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 3,
+     "FN": 3,
+     "TN": 894,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.997,
+     "precision": 0.571,
+     "F1": 0.571,
+     "AUROC": 0.945,
+     "average_precision": 0.664
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 131,
+     "FP": 55,
+     "FN": 62,
+     "TN": 888,
+     "sensitivity_recall": 0.679,
+     "specificity": 0.942,
+     "precision": 0.704,
+     "F1": 0.691,
+     "AUROC": 0.917,
+     "average_precision": 0.767
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 17,
+     "FP": 13,
+     "FN": 7,
+     "TN": 1099,
+     "sensitivity_recall": 0.708,
+     "specificity": 0.988,
+     "precision": 0.567,
+     "F1": 0.63,
+     "AUROC": 0.955,
+     "average_precision": 0.673
+    }
+   },
+   "mean_AUROC": 0.951,
+   "mean_average_precision": 0.7484,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9245,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.764,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.618,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.6166,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.7083,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7949,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0905,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0905,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0549,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0487,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.712,
+     "exact": 0.828,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       7,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.557,
+     "exact": 0.957,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       679,
+       10,
+       1,
+       1
+      ],
+      [
+       8,
+       7,
+       2,
+       2
+      ],
+      [
+       1,
+       4,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "jpeg": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 222,
+     "FP": 75,
+     "FN": 223,
+     "TN": 2575,
+     "sensitivity_recall": 0.499,
+     "specificity": 0.972,
+     "precision": 0.747,
+     "F1": 0.598,
+     "AUROC": 0.923,
+     "average_precision": 0.732
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 18,
+     "FP": 10,
+     "FN": 7,
+     "TN": 869,
+     "sensitivity_recall": 0.72,
+     "specificity": 0.989,
+     "precision": 0.643,
+     "F1": 0.679,
+     "AUROC": 0.989,
+     "average_precision": 0.815
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 2,
+     "FN": 3,
+     "TN": 895,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.998,
+     "precision": 0.667,
+     "F1": 0.615,
+     "AUROC": 0.944,
+     "average_precision": 0.553
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 99,
+     "FP": 66,
+     "FN": 94,
+     "TN": 877,
+     "sensitivity_recall": 0.513,
+     "specificity": 0.93,
+     "precision": 0.6,
+     "F1": 0.553,
+     "AUROC": 0.826,
+     "average_precision": 0.609
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 5,
+     "FP": 3,
+     "FN": 19,
+     "TN": 1109,
+     "sensitivity_recall": 0.208,
+     "specificity": 0.997,
+     "precision": 0.625,
+     "F1": 0.312,
+     "AUROC": 0.912,
+     "average_precision": 0.372
+    }
+   },
+   "mean_AUROC": 0.9188,
+   "mean_average_precision": 0.6162,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9546,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.6539,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.4742,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.5026,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.2083,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7491,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0271,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0271,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0183,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0313,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.691,
+     "exact": 0.793,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       15,
+       1,
+       0,
+       0
+      ],
+      [
+       4,
+       7,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.602,
+     "exact": 0.963,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       681,
+       9,
+       1,
+       0
+      ],
+      [
+       8,
+       8,
+       0,
+       3
+      ],
+      [
+       1,
+       3,
+       4,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "blur": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 206,
+     "FP": 70,
+     "FN": 239,
+     "TN": 2580,
+     "sensitivity_recall": 0.463,
+     "specificity": 0.974,
+     "precision": 0.746,
+     "F1": 0.571,
+     "AUROC": 0.91,
+     "average_precision": 0.706
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 17,
+     "FP": 4,
+     "FN": 8,
+     "TN": 875,
+     "sensitivity_recall": 0.68,
+     "specificity": 0.995,
+     "precision": 0.81,
+     "F1": 0.739,
+     "AUROC": 0.99,
+     "average_precision": 0.829
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 0,
+     "FN": 3,
+     "TN": 897,
+     "sensitivity_recall": 0.571,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "F1": 0.727,
+     "AUROC": 0.918,
+     "average_precision": 0.68
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 95,
+     "FP": 31,
+     "FN": 98,
+     "TN": 912,
+     "sensitivity_recall": 0.492,
+     "specificity": 0.967,
+     "precision": 0.754,
+     "F1": 0.596,
+     "AUROC": 0.864,
+     "average_precision": 0.689
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 13,
+     "FP": 7,
+     "FN": 11,
+     "TN": 1105,
+     "sensitivity_recall": 0.542,
+     "specificity": 0.994,
+     "precision": 0.65,
+     "F1": 0.591,
+     "AUROC": 0.885,
+     "average_precision": 0.506
+    }
+   },
+   "mean_AUROC": 0.9134,
+   "mean_average_precision": 0.682,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9638,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.5573,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.4157,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.4715,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.5417,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7764,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0498,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0498,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0268,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0242,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.682,
+     "exact": 0.793,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       5,
+       6,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.559,
+     "exact": 0.965,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       685,
+       4,
+       1,
+       1
+      ],
+      [
+       9,
+       7,
+       2,
+       1
+      ],
+      [
+       1,
+       4,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "noise": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 233,
+     "FP": 74,
+     "FN": 212,
+     "TN": 2576,
+     "sensitivity_recall": 0.524,
+     "specificity": 0.972,
+     "precision": 0.759,
+     "F1": 0.62,
+     "AUROC": 0.926,
+     "average_precision": 0.741
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 18,
+     "FP": 4,
+     "FN": 7,
+     "TN": 875,
+     "sensitivity_recall": 0.72,
+     "specificity": 0.995,
+     "precision": 0.818,
+     "F1": 0.766,
+     "AUROC": 0.991,
+     "average_precision": 0.812
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 2,
+     "FN": 3,
+     "TN": 895,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.998,
+     "precision": 0.667,
+     "F1": 0.615,
+     "AUROC": 0.958,
+     "average_precision": 0.544
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 81,
+     "FP": 32,
+     "FN": 112,
+     "TN": 911,
+     "sensitivity_recall": 0.42,
+     "specificity": 0.966,
+     "precision": 0.717,
+     "F1": 0.529,
+     "AUROC": 0.846,
+     "average_precision": 0.65
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 6,
+     "FP": 4,
+     "FN": 18,
+     "TN": 1108,
+     "sensitivity_recall": 0.25,
+     "specificity": 0.996,
+     "precision": 0.6,
+     "F1": 0.353,
+     "AUROC": 0.908,
+     "average_precision": 0.39
+    }
+   },
+   "mean_AUROC": 0.9258,
+   "mean_average_precision": 0.6274,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9675,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.6067,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.4944,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.399,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.25,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7597,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0362,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0362,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0211,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0294,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.722,
+     "exact": 0.828,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       15,
+       1,
+       0,
+       0
+      ],
+      [
+       3,
+       8,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.565,
+     "exact": 0.963,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       681,
+       10,
+       0,
+       0
+      ],
+      [
+       8,
+       10,
+       0,
+       1
+      ],
+      [
+       1,
+       5,
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "dark": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 299,
+     "FP": 122,
+     "FN": 146,
+     "TN": 2528,
+     "sensitivity_recall": 0.672,
+     "specificity": 0.954,
+     "precision": 0.71,
+     "F1": 0.691,
+     "AUROC": 0.936,
+     "average_precision": 0.761
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 19,
+     "FP": 8,
+     "FN": 6,
+     "TN": 871,
+     "sensitivity_recall": 0.76,
+     "specificity": 0.991,
+     "precision": 0.704,
+     "F1": 0.731,
+     "AUROC": 0.991,
+     "average_precision": 0.8
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 5,
+     "FP": 1,
+     "FN": 2,
+     "TN": 896,
+     "sensitivity_recall": 0.714,
+     "specificity": 0.999,
+     "precision": 0.833,
+     "F1": 0.769,
+     "AUROC": 0.936,
+     "average_precision": 0.702
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 114,
+     "FP": 44,
+     "FN": 79,
+     "TN": 899,
+     "sensitivity_recall": 0.591,
+     "specificity": 0.953,
+     "precision": 0.722,
+     "F1": 0.65,
+     "AUROC": 0.897,
+     "average_precision": 0.722
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 15,
+     "FP": 10,
+     "FN": 9,
+     "TN": 1102,
+     "sensitivity_recall": 0.625,
+     "specificity": 0.991,
+     "precision": 0.6,
+     "F1": 0.612,
+     "AUROC": 0.95,
+     "average_precision": 0.597
+    }
+   },
+   "mean_AUROC": 0.942,
+   "mean_average_precision": 0.7164,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9503,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.7326,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.5978,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.5181,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.625,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7931,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0498,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0498,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0408,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0419,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.682,
+     "exact": 0.793,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       4,
+       6,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.558,
+     "exact": 0.961,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       682,
+       8,
+       1,
+       0
+      ],
+      [
+       8,
+       7,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "yellow": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 311,
+     "FP": 134,
+     "FN": 134,
+     "TN": 2516,
+     "sensitivity_recall": 0.699,
+     "specificity": 0.949,
+     "precision": 0.699,
+     "F1": 0.699,
+     "AUROC": 0.938,
+     "average_precision": 0.772
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 18,
+     "FP": 11,
+     "FN": 7,
+     "TN": 868,
+     "sensitivity_recall": 0.72,
+     "specificity": 0.987,
+     "precision": 0.621,
+     "F1": 0.667,
+     "AUROC": 0.992,
+     "average_precision": 0.829
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 2,
+     "FN": 3,
+     "TN": 895,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.998,
+     "precision": 0.667,
+     "F1": 0.615,
+     "AUROC": 0.938,
+     "average_precision": 0.558
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 117,
+     "FP": 48,
+     "FN": 76,
+     "TN": 895,
+     "sensitivity_recall": 0.606,
+     "specificity": 0.949,
+     "precision": 0.709,
+     "F1": 0.654,
+     "AUROC": 0.9,
+     "average_precision": 0.744
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 20,
+     "FP": 66,
+     "FN": 4,
+     "TN": 1046,
+     "sensitivity_recall": 0.833,
+     "specificity": 0.941,
+     "precision": 0.233,
+     "F1": 0.364,
+     "AUROC": 0.966,
+     "average_precision": 0.719
+    }
+   },
+   "mean_AUROC": 0.9468,
+   "mean_average_precision": 0.7244,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9091,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.7775,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.591,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.4819,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.8333,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7694,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0452,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0452,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0423,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0449,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.691,
+     "exact": 0.793,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       15,
+       1,
+       0,
+       0
+      ],
+      [
+       3,
+       7,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.576,
+     "exact": 0.961,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       682,
+       7,
+       1,
+       1
+      ],
+      [
+       9,
+       6,
+       3,
+       1
+      ],
+      [
+       1,
+       3,
+       4,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "low_resolution": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 273,
+     "FP": 102,
+     "FN": 172,
+     "TN": 2548,
+     "sensitivity_recall": 0.613,
+     "specificity": 0.962,
+     "precision": 0.728,
+     "F1": 0.666,
+     "AUROC": 0.935,
+     "average_precision": 0.761
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 17,
+     "FP": 5,
+     "FN": 8,
+     "TN": 874,
+     "sensitivity_recall": 0.68,
+     "specificity": 0.994,
+     "precision": 0.773,
+     "F1": 0.723,
+     "AUROC": 0.991,
+     "average_precision": 0.833
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 2,
+     "FN": 3,
+     "TN": 895,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.998,
+     "precision": 0.667,
+     "F1": 0.615,
+     "AUROC": 0.924,
+     "average_precision": 0.659
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 106,
+     "FP": 37,
+     "FN": 87,
+     "TN": 906,
+     "sensitivity_recall": 0.549,
+     "specificity": 0.961,
+     "precision": 0.741,
+     "F1": 0.631,
+     "AUROC": 0.896,
+     "average_precision": 0.738
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.155,
+     "TP": 16,
+     "FP": 13,
+     "FN": 8,
+     "TN": 1099,
+     "sensitivity_recall": 0.667,
+     "specificity": 0.988,
+     "precision": 0.552,
+     "F1": 0.604,
+     "AUROC": 0.923,
+     "average_precision": 0.6
+    }
+   },
+   "mean_AUROC": 0.9338,
+   "mean_average_precision": 0.7182,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9503,
+     "teeth": 1629
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.6629,
+     "teeth": 445
+    },
+    "decayed teeth named Carious": {
+     "share": 0.5438,
+     "teeth": 445
+    },
+    "fillings named Restored": {
+     "share": 0.4715,
+     "teeth": 193
+    },
+    "crowns named Crowned": {
+     "share": 0.6667,
+     "teeth": 24
+    },
+    "all teeth with a known status": {
+     "share": 0.7861,
+     "teeth": 1136
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0679,
+     "teeth": 221
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0679,
+     "teeth": 221
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.038,
+     "teeth": 710
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0328,
+     "teeth": 2650
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.712,
+     "exact": 0.828,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       4,
+       7,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.545,
+     "exact": 0.963,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       684,
+       5,
+       2,
+       0
+      ],
+      [
+       10,
+       6,
+       2,
+       1
+      ],
+      [
+       1,
+       4,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "test": {
+  "clean": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 288,
+     "FP": 93,
+     "FN": 70,
+     "TN": 2025,
+     "sensitivity_recall": 0.804,
+     "specificity": 0.956,
+     "precision": 0.756,
+     "F1": 0.779,
+     "AUROC": 0.965,
+     "average_precision": 0.86
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 11,
+     "FP": 12,
+     "FN": 10,
+     "TN": 792,
+     "sensitivity_recall": 0.524,
+     "specificity": 0.985,
+     "precision": 0.478,
+     "F1": 0.5,
+     "AUROC": 0.947,
+     "average_precision": 0.485
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 1,
+     "FN": 3,
+     "TN": 819,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.999,
+     "precision": 0.667,
+     "F1": 0.5,
+     "AUROC": 0.946,
+     "average_precision": 0.411
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 39,
+     "FP": 23,
+     "FN": 12,
+     "TN": 564,
+     "sensitivity_recall": 0.765,
+     "specificity": 0.961,
+     "precision": 0.629,
+     "F1": 0.69,
+     "AUROC": 0.968,
+     "average_precision": 0.74
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 8,
+     "FP": 8,
+     "FN": 1,
+     "TN": 621,
+     "sensitivity_recall": 0.889,
+     "specificity": 0.987,
+     "precision": 0.5,
+     "F1": 0.64,
+     "AUROC": 0.964,
+     "average_precision": 0.584
+    }
+   },
+   "mean_AUROC": 0.958,
+   "mean_average_precision": 0.616,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9351,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.8575,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.7598,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.5882,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.8889,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.8574,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0556,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0559,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0667,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0434,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.523,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       9,
+       2,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.59,
+     "exact": 0.967,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       634,
+       9,
+       1,
+       0
+      ],
+      [
+       9,
+       4,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "jpeg": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 238,
+     "FP": 48,
+     "FN": 120,
+     "TN": 2070,
+     "sensitivity_recall": 0.665,
+     "specificity": 0.977,
+     "precision": 0.832,
+     "F1": 0.739,
+     "AUROC": 0.953,
+     "average_precision": 0.842
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 7,
+     "FP": 6,
+     "FN": 14,
+     "TN": 798,
+     "sensitivity_recall": 0.333,
+     "specificity": 0.993,
+     "precision": 0.538,
+     "F1": 0.412,
+     "AUROC": 0.948,
+     "average_precision": 0.505
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 2,
+     "FN": 3,
+     "TN": 818,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.998,
+     "precision": 0.5,
+     "F1": 0.444,
+     "AUROC": 0.961,
+     "average_precision": 0.257
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 40,
+     "FP": 57,
+     "FN": 11,
+     "TN": 530,
+     "sensitivity_recall": 0.784,
+     "specificity": 0.903,
+     "precision": 0.412,
+     "F1": 0.541,
+     "AUROC": 0.937,
+     "average_precision": 0.599
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 2,
+     "FP": 2,
+     "FN": 7,
+     "TN": 627,
+     "sensitivity_recall": 0.222,
+     "specificity": 0.997,
+     "precision": 0.5,
+     "F1": 0.308,
+     "AUROC": 0.94,
+     "average_precision": 0.518
+    }
+   },
+   "mean_AUROC": 0.9478,
+   "mean_average_precision": 0.5442,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9407,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.7793,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.6369,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.7451,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.2222,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.8088,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0185,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0186,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0267,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0264,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.47,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       10,
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.566,
+     "exact": 0.965,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       634,
+       8,
+       2,
+       0
+      ],
+      [
+       11,
+       3,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "blur": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 192,
+     "FP": 32,
+     "FN": 166,
+     "TN": 2086,
+     "sensitivity_recall": 0.536,
+     "specificity": 0.985,
+     "precision": 0.857,
+     "F1": 0.66,
+     "AUROC": 0.921,
+     "average_precision": 0.773
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 3,
+     "FP": 4,
+     "FN": 18,
+     "TN": 800,
+     "sensitivity_recall": 0.143,
+     "specificity": 0.995,
+     "precision": 0.429,
+     "F1": 0.214,
+     "AUROC": 0.924,
+     "average_precision": 0.367
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 1,
+     "FN": 3,
+     "TN": 819,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.999,
+     "precision": 0.667,
+     "F1": 0.5,
+     "AUROC": 0.889,
+     "average_precision": 0.278
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 27,
+     "FP": 22,
+     "FN": 24,
+     "TN": 565,
+     "sensitivity_recall": 0.529,
+     "specificity": 0.963,
+     "precision": 0.551,
+     "F1": 0.54,
+     "AUROC": 0.913,
+     "average_precision": 0.585
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 4,
+     "FP": 6,
+     "FN": 5,
+     "TN": 623,
+     "sensitivity_recall": 0.444,
+     "specificity": 0.99,
+     "precision": 0.4,
+     "F1": 0.421,
+     "AUROC": 0.909,
+     "average_precision": 0.488
+    }
+   },
+   "mean_AUROC": 0.9112,
+   "mean_average_precision": 0.4982,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9604,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.6034,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.5056,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.4706,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.4444,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.8339,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.037,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0373,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0187,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0165,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.417,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       11,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.401,
+     "exact": 0.967,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       637,
+       7,
+       0,
+       0
+      ],
+      [
+       11,
+       3,
+       0,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "noise": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 229,
+     "FP": 40,
+     "FN": 129,
+     "TN": 2078,
+     "sensitivity_recall": 0.64,
+     "specificity": 0.981,
+     "precision": 0.851,
+     "F1": 0.73,
+     "AUROC": 0.953,
+     "average_precision": 0.835
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 5,
+     "FP": 4,
+     "FN": 16,
+     "TN": 800,
+     "sensitivity_recall": 0.238,
+     "specificity": 0.995,
+     "precision": 0.556,
+     "F1": 0.333,
+     "AUROC": 0.95,
+     "average_precision": 0.468
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 3,
+     "FN": 3,
+     "TN": 817,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.996,
+     "precision": 0.4,
+     "F1": 0.4,
+     "AUROC": 0.925,
+     "average_precision": 0.295
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 27,
+     "FP": 17,
+     "FN": 24,
+     "TN": 570,
+     "sensitivity_recall": 0.529,
+     "specificity": 0.971,
+     "precision": 0.614,
+     "F1": 0.568,
+     "AUROC": 0.923,
+     "average_precision": 0.596
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 0,
+     "FP": 6,
+     "FN": 9,
+     "TN": 623,
+     "sensitivity_recall": 0.0,
+     "specificity": 0.99,
+     "precision": 0.0,
+     "F1": 0.0,
+     "AUROC": 0.92,
+     "average_precision": 0.226
+    }
+   },
+   "mean_AUROC": 0.9342,
+   "mean_average_precision": 0.484,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9676,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.7011,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.6369,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.4118,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.0,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.8307,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0247,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0248,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0107,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0217,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.583,
+     "exact": 0.875,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       11,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.531,
+     "exact": 0.968,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       635,
+       9,
+       0,
+       0
+      ],
+      [
+       9,
+       5,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "dark": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 273,
+     "FP": 97,
+     "FN": 85,
+     "TN": 2021,
+     "sensitivity_recall": 0.763,
+     "specificity": 0.954,
+     "precision": 0.738,
+     "F1": 0.75,
+     "AUROC": 0.96,
+     "average_precision": 0.848
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 7,
+     "FP": 10,
+     "FN": 14,
+     "TN": 794,
+     "sensitivity_recall": 0.333,
+     "specificity": 0.988,
+     "precision": 0.412,
+     "F1": 0.368,
+     "AUROC": 0.938,
+     "average_precision": 0.456
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 3,
+     "FP": 3,
+     "FN": 2,
+     "TN": 817,
+     "sensitivity_recall": 0.6,
+     "specificity": 0.996,
+     "precision": 0.5,
+     "F1": 0.545,
+     "AUROC": 0.945,
+     "average_precision": 0.488
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 30,
+     "FP": 15,
+     "FN": 21,
+     "TN": 572,
+     "sensitivity_recall": 0.588,
+     "specificity": 0.974,
+     "precision": 0.667,
+     "F1": 0.625,
+     "AUROC": 0.952,
+     "average_precision": 0.612
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 2,
+     "FP": 3,
+     "FN": 7,
+     "TN": 626,
+     "sensitivity_recall": 0.222,
+     "specificity": 0.995,
+     "precision": 0.4,
+     "F1": 0.286,
+     "AUROC": 0.913,
+     "average_precision": 0.495
+    }
+   },
+   "mean_AUROC": 0.9416,
+   "mean_average_precision": 0.5798,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9446,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.7989,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.7235,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.5098,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.2222,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.8323,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0247,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0248,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0613,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0453,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.553,
+     "exact": 0.812,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       10,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.591,
+     "exact": 0.968,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       635,
+       9,
+       0,
+       0
+      ],
+      [
+       7,
+       4,
+       3,
+       0
+      ],
+      [
+       2,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "yellow": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 286,
+     "FP": 96,
+     "FN": 72,
+     "TN": 2022,
+     "sensitivity_recall": 0.799,
+     "specificity": 0.955,
+     "precision": 0.749,
+     "F1": 0.773,
+     "AUROC": 0.963,
+     "average_precision": 0.857
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 7,
+     "FP": 10,
+     "FN": 14,
+     "TN": 794,
+     "sensitivity_recall": 0.333,
+     "specificity": 0.988,
+     "precision": 0.412,
+     "F1": 0.368,
+     "AUROC": 0.938,
+     "average_precision": 0.39
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 2,
+     "FN": 3,
+     "TN": 818,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.998,
+     "precision": 0.5,
+     "F1": 0.444,
+     "AUROC": 0.98,
+     "average_precision": 0.462
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 35,
+     "FP": 22,
+     "FN": 16,
+     "TN": 565,
+     "sensitivity_recall": 0.686,
+     "specificity": 0.963,
+     "precision": 0.614,
+     "F1": 0.648,
+     "AUROC": 0.965,
+     "average_precision": 0.718
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 8,
+     "FP": 28,
+     "FN": 1,
+     "TN": 601,
+     "sensitivity_recall": 0.889,
+     "specificity": 0.955,
+     "precision": 0.222,
+     "F1": 0.356,
+     "AUROC": 0.973,
+     "average_precision": 0.619
+    }
+   },
+   "mean_AUROC": 0.9638,
+   "mean_average_precision": 0.6092,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9201,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.8408,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.743,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.4706,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.8889,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.8323,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0494,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0497,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.0507,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0411,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.47,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       10,
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.481,
+     "exact": 0.959,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       631,
+       11,
+       2,
+       0
+      ],
+      [
+       10,
+       3,
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "low_resolution": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 240,
+     "FP": 61,
+     "FN": 118,
+     "TN": 2057,
+     "sensitivity_recall": 0.67,
+     "specificity": 0.971,
+     "precision": 0.797,
+     "F1": 0.728,
+     "AUROC": 0.949,
+     "average_precision": 0.828
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 7,
+     "FP": 4,
+     "FN": 14,
+     "TN": 800,
+     "sensitivity_recall": 0.333,
+     "specificity": 0.995,
+     "precision": 0.636,
+     "F1": 0.438,
+     "AUROC": 0.935,
+     "average_precision": 0.372
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 1,
+     "FN": 3,
+     "TN": 819,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.999,
+     "precision": 0.667,
+     "F1": 0.5,
+     "AUROC": 0.951,
+     "average_precision": 0.329
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 31,
+     "FP": 20,
+     "FN": 20,
+     "TN": 567,
+     "sensitivity_recall": 0.608,
+     "specificity": 0.966,
+     "precision": 0.608,
+     "F1": 0.608,
+     "AUROC": 0.938,
+     "average_precision": 0.659
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.155,
+     "TP": 7,
+     "FP": 9,
+     "FN": 2,
+     "TN": 620,
+     "sensitivity_recall": 0.778,
+     "specificity": 0.986,
+     "precision": 0.438,
+     "F1": 0.56,
+     "AUROC": 0.928,
+     "average_precision": 0.471
+    }
+   },
+   "mean_AUROC": 0.9402,
+   "mean_average_precision": 0.5318,
+   "tooth_status": {
+    "sound teeth read as Sound": {
+     "share": 0.9509,
+     "teeth": 1264
+    },
+    "decayed teeth flagged (any finding)": {
+     "share": 0.7318,
+     "teeth": 358
+    },
+    "decayed teeth named Carious": {
+     "share": 0.6425,
+     "teeth": 358
+    },
+    "fillings named Restored": {
+     "share": 0.4314,
+     "teeth": 51
+    },
+    "crowns named Crowned": {
+     "share": 0.7778,
+     "teeth": 9
+    },
+    "all teeth with a known status": {
+     "share": 0.848,
+     "teeth": 638
+    }
+   },
+   "false_decay": {
+    "worn teeth without decay": {
+     "share": 0.0432,
+     "teeth": 162
+    },
+    "strongly worn teeth without decay (a quarter of the close-up or more)": {
+     "share": 0.0435,
+     "teeth": 161
+    },
+    "other AlphaDent teeth without decay": {
+     "share": 0.04,
+     "teeth": 375
+    },
+    "all teeth known to be free of decay": {
+     "share": 0.0288,
+     "teeth": 2118
+    }
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.47,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       10,
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.483,
+     "exact": 0.965,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       635,
+       9,
+       0,
+       0
+      ],
+      [
+       11,
+       3,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

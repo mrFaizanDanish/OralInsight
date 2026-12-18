@@ -1,0 +1,68 @@
+{
+ "head": [
+  "Test photographs",
+  "Framing",
+  "Photographs",
+  "Found, before",
+  "Found, after",
+  "Numbered right, before",
+  "Numbered right, after"
+ ],
+ "rows": [
+  [
+   "IOP-Compass",
+   "as taken",
+   240,
+   "98.98 %",
+   "99.19 %",
+   "93.61 %",
+   "93.77 %"
+  ],
+  [
+   "IOP-Compass",
+   "from far away (a third of the size)",
+   240,
+   "91.9 %",
+   "99.05 %",
+   "80.23 %",
+   "93.46 %"
+  ],
+  [
+   "IOP-Compass",
+   "very near (about four teeth wide)",
+   240,
+   "87.24 %",
+   "99.06 %",
+   "69.53 %",
+   "90.24 %"
+  ],
+  [
+   "Clinic photographs",
+   "as taken",
+   127,
+   "50.57 %",
+   "91.4 %",
+   "25.81 %",
+   "83.98 %"
+  ],
+  [
+   "Clinic photographs",
+   "from far away (a third of the size)",
+   127,
+   "27.95 %",
+   "82.13 %",
+   "12.74 %",
+   "77.09 %"
+  ],
+  [
+   "Clinic photographs",
+   "very near (about four teeth wide)",
+   127,
+   "39.72 %",
+   "84.35 %",
+   "13.46 %",
+   "76.04 %"
+  ]
+ ],
+ "note": "Far and near pictures were made from the labelled photographs by a separate test script that is not part of this repository. The side views of IOP-Compass were given to each version the way round it was trained for, so this table does not test the decision about left and right."
+}

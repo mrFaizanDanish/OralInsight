@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral Insight</title>
+<meta name="theme-color" content="#072B2D">
+<link rel="icon" href="static/logo.png" type="image/png">
+<link rel="preload" href="static/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="static/style.css">
+<script src="static/app.js" defer></script>
+</head>
+<body class="home">
+<header class="top">
+  <div class="top-inner">
+    <img class="logo" src="static/logo.png" width="192" height="192" alt="">
+    <h1 class="brand">Oral Insight</h1>
+    <img class="university" src="static/university_of_lahore.png" width="499" height="151" alt="The University of Lahore">
+    <button type="button" class="button" id="new-case">New case</button>
+  </div>
+</header>
+
+<main class="page">
+  <noscript><div class="message">Oral Insight needs JavaScript. Please switch it on in your browser.</div></noscript>
+  <div class="message" id="message" role="alert" hidden>
+    <span id="message-text"></span>
+    <button type="button" id="message-close" aria-label="Close message">&times;</button>
+  </div>
+
+  <section class="start" id="start" aria-labelledby="start-title">
+    <div class="intro">
+      <h2 id="start-title">From one photo to a treatment plan</h2>
+      <p class="lead">Upload an intraoral photo. Every tooth gets its number and is checked, and a treatment is suggested for each one that needs it.</p>
+      <label class="dropzone">
+        <input type="file" class="file-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+        <span class="button-primary"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 15.5V18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2.5"/></svg>Upload photo</span>
+        <span class="note">Click, drop a file here, or paste it with Ctrl+V</span>
+      </label>
+      <p class="note">A clear photo showing several teeth works best. JPG or PNG, not an X-ray.</p>
+    </div>
+    <div class="arch">
+      <img src="static/arch.webp" width="1500" height="1200" alt="Model of a lower jaw. Every tooth carries its number, and a missing tooth is marked.">
+      <!-- numbers --><svg viewBox="0 0 1000 843" aria-hidden="true"><g><rect class="plate" x="105" y="145" width="44" height="30" rx="6"/><text x="127" y="167">47</text></g><g class="missing"><rect class="box" x="91" y="306" width="182" height="139" rx="8"/><rect class="plate" x="155" y="274" width="54" height="30" rx="6"/><text x="182" y="296">46?</text></g><g><rect class="plate" x="228" y="348" width="44" height="30" rx="6"/><text x="250" y="369">45</text></g><g><rect class="plate" x="303" y="419" width="44" height="30" rx="6"/><text x="325" y="440">44</text></g><g><rect class="plate" x="390" y="446" width="44" height="30" rx="6"/><text x="412" y="467">43</text></g><g><rect class="plate" x="496" y="492" width="44" height="30" rx="6"/><text x="518" y="514">42</text></g><g><rect class="plate" x="594" y="502" width="44" height="30" rx="6"/><text x="616" y="524">41</text></g><g><rect class="plate" x="685" y="478" width="44" height="30" rx="6"/><text x="707" y="500">31</text></g><g><rect class="plate" x="762" y="427" width="44" height="30" rx="6"/><text x="784" y="449">32</text></g><g><rect class="plate" x="824" y="354" width="44" height="30" rx="6"/><text x="846" y="375">33</text></g><g><rect class="plate" x="856" y="305" width="44" height="30" rx="6"/><text x="878" y="327">34</text></g><g><rect class="plate" x="871" y="229" width="44" height="30" rx="6"/><text x="893" y="251">35</text></g><g class="chosen"><rect class="box" x="805" y="133" width="166" height="172" rx="8"/><rect class="plate" x="866" y="101" width="44" height="30" rx="6"/><text x="888" y="123">36</text></g><g><rect class="plate" x="835" y="17" width="44" height="30" rx="6"/><text x="857" y="39">37</text></g></svg><!-- /numbers -->
+    </div>
+  </section>
+
+  <div id="workspace" hidden>
+    <div class="columns">
+      <section class="card" id="photo-card">
+        <h2>Photo</h2>
+        <div class="photo" id="photo">
+          <img id="photo-image" alt="Intraoral photo">
+          <canvas id="photo-boxes" role="img"></canvas>
+        </div>
+        <p class="message plain" id="no-teeth">No single teeth were found in this photo. The findings describe the photo as a whole. A photo showing several teeth gives better results.</p>
+        <div class="side-note" id="jaw-note" role="status" hidden>
+          <span>The app is not sure whether this photo shows the upper or the lower teeth. Please check the tooth numbers. If it is the other jaw, press “Swap upper and lower”.</span>
+          <button type="button" class="button" id="jaw-ok">Jaw is correct</button>
+        </div>
+        <div class="side-note" id="side-note" role="status" hidden>
+          <span>Left and right are uncertain in this photo, for example because of a mouth mirror. Please check the tooth numbers. If the sides are exchanged, press “Swap left and right”.</span>
+          <button type="button" class="button" id="side-ok">Sides are correct</button>
+        </div>
+        <div id="tooth-tools">
+          <div class="chips" id="chips" role="group" aria-label="Tooth to assess"></div>
+          <p class="note" id="photo-caption"></p>
+        </div>
+        <div class="actions">
+          <button type="button" class="button" id="swap" title="Use this if the patient's left and right are exchanged, for example when the photo was not taken in a mirror (or was, for a view that normally is not).">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15m0 0-4-4m4 4-4 4M20 16H5m0 0 4-4m-4 4 4 4"/></svg>Swap left and right</button>
+          <button type="button" class="button" id="swap-jaw" title="Use this if the photo shows the other jaw: upper numbers become lower numbers and the other way round." hidden>
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v15m0 0-4-4m4 4 4-4M16 19V4m0 0-4 4m4-4 4 4"/></svg>Swap upper and lower</button>
+          <label class="button file-button">
+            <input type="file" class="file-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 15.5V18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2.5"/></svg>Replace photo</label>
+        </div>
+      </section>
+
+      <section class="card" id="findings-card">
+        <h2 id="findings-title">Findings</h2>
+        <div id="findings"></div>
+        <div class="heading-row">
+          <h3>Clinical examination</h3>
+          <button type="button" class="button" id="estimate" title="Fills the three entries with a best guess from the photo. Replace them with the real exam results.">Estimate from the photo</button>
+        </div>
+        <div id="exam"></div>
+      </section>
+    </div>
+
+    <section class="card" id="mouth-card">
+      <h2>Whole mouth</h2>
+      <div class="chart" id="chart" role="group" aria-label="Dental chart. Choose a tooth."></div>
+      <dl class="stats" id="stats"></dl>
+      <div id="suggestions"></div>
+    </section>
+
+    <section class="card" id="plan-section">
+      <div class="heading-row">
+        <h2>Treatment plan</h2>
+        <button type="button" class="button-primary" id="create-plan" disabled>Create treatment plan</button>
+      </div>
+      <p class="note" id="plan-hint" aria-live="polite"></p>
+      <div class="plan" id="plan-card" hidden>
+        <div class="plan-main">
+          <p class="note" id="plan-context"></p>
+          <p class="plan-title" id="plan-title"></p>
+          <p id="plan-material"></p>
+          <h3>Based on</h3>
+          <ul id="plan-reasons"></ul>
+          <div id="plan-notes-box">
+            <h3>Please re-check</h3>
+            <ul id="plan-notes"></ul>
+          </div>
+        </div>
+        <div>
+          <h3>Confidence: <span class="level" id="plan-confidence"></span></h3>
+          <div class="meter" id="plan-meter" aria-hidden="true"><i></i><i></i><i></i></div>
+          <ul id="plan-confidence-reasons"></ul>
+          <h3>Also suitable</h3>
+          <p id="plan-alternatives"></p>
+          <button type="button" class="button" id="download">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0 4.5-4.5M12 16l-4.5-4.5M4 15.5V18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2.5"/></svg>Download report</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <p>Project prepared by <strong>Faizan Danish</strong>, The University of Lahore</p>
+  <a href="static/sources.html">Data and licences</a>
+</footer>
+
+<div class="drop-hint" id="drop-hint" hidden><div>Drop the photo to open it</div></div>
+<div class="busy" id="busy" role="status" hidden>
+  <div class="busy-box"><span class="scan" aria-hidden="true"><img src="static/tooth.webp" alt=""></span><span id="busy-text"></span></div>
+</div>
+</body>
+</html>

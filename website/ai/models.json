@@ -1,0 +1,150 @@
+{
+ "detector": {
+  "file": "detector.onnx",
+  "size": 960,
+  "input": "images",
+  "output": "output0",
+  "classes": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
+  ],
+  "bytes": 42093233,
+  "sha256": "efdf1eb0d3721d02f0cb4baa9fea749cfcefa33b3cb822422a96b07accc0be7a"
+ },
+ "lesions": [
+  {
+   "file": "lesions_1.onnx",
+   "size": 224,
+   "names": [
+    "caries",
+    "cavity",
+    "crack",
+    "filling",
+    "crown",
+    "crack_visual"
+   ],
+   "grades": [
+    "High",
+    "Medium",
+    "Low",
+    "Very low"
+   ],
+   "bytes": 46132008,
+   "sha256": "2c9891194d28a71d4caccf042ec07e3a38e9a0f2a45e153984c93c4ea0db5a3c"
+  },
+  {
+   "file": "lesions_2.onnx",
+   "size": 224,
+   "names": [
+    "caries",
+    "cavity",
+    "crack",
+    "filling",
+    "crown",
+    "crack_visual"
+   ],
+   "grades": [
+    "High",
+    "Medium",
+    "Low",
+    "Very low"
+   ],
+   "bytes": 44740211,
+   "sha256": "e091794d68a368086e95adc05c7f10f52a347c1e800c48db46678a5449b3877b"
+  }
+ ],
+ "photo": {
+  "file": "photo.onnx",
+  "size": 224,
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "fields": {
+   "Arch": [
+    "Maxillary",
+    "Mandibular"
+   ],
+   "Tooth_Type": [
+    "Anterior",
+    "Premolar",
+    "Molar",
+    "Multiple"
+   ],
+   "Tooth_Status": [
+    "Sound",
+    "Carious",
+    "Restored",
+    "Crowned",
+    "Missing",
+    "Root remnant"
+   ],
+   "Missing_Span": [
+    "None",
+    "Bounded-single",
+    "Bounded-multiple",
+    "Free-end"
+   ],
+   "Adjacent_Teeth": [
+    "Intact",
+    "Restored",
+    "NA"
+   ],
+   "Cusp_Involvement": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "Remaining_Structure": [
+    "Very low",
+    "Low",
+    "Medium",
+    "High",
+    "None",
+    "NA"
+   ],
+   "Crack_Lines": [
+    "Present",
+    "None",
+    "NA"
+   ],
+   "Esthetic_Concern": [
+    "Yes",
+    "No"
+   ]
+  },
+  "bytes": 45406072,
+  "sha256": "7c6c48658aa86448e2688312c8015ec61c906ad3a715d9576abf970e8be86685"
+ }
+}

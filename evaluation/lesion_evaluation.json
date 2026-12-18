@@ -1,0 +1,1695 @@
+{
+ "run": "lesion_final",
+ "decision": {
+  "rule": "On the select patients: the new model replaces the original if its mean average precision over the five findings is higher and its mean AUROC is not more than 0.002 lower; the average of both models is used only if its mean average precision beats the better single model by at least 0.01.",
+  "select_mean_average_precision": {
+   "original": 0.7232,
+   "new": 0.7312,
+   "average": 0.7476
+  },
+  "select_mean_AUROC": {
+   "original": 0.9488,
+   "new": 0.9502,
+   "average": 0.9548
+  },
+  "using": "average",
+  "note": "The original model had trained on the dev patients, so its dev scores are not comparable. Scores on the test patients played no part in this decision."
+ },
+ "original": {
+  "dev": {
+   "teeth": 4501,
+   "findings": {
+    "caries": {
+     "positives": 688,
+     "negatives": 3813,
+     "cutoff": 0.7,
+     "TP": 542,
+     "FP": 195,
+     "FN": 146,
+     "TN": 3618,
+     "sensitivity_recall": 0.788,
+     "specificity": 0.949,
+     "precision": 0.735,
+     "F1": 0.761,
+     "AUROC": 0.965,
+     "average_precision": 0.859
+    },
+    "cavity": {
+     "positives": 38,
+     "negatives": 1212,
+     "cutoff": 0.8,
+     "TP": 35,
+     "FP": 17,
+     "FN": 3,
+     "TN": 1195,
+     "sensitivity_recall": 0.921,
+     "specificity": 0.986,
+     "precision": 0.673,
+     "F1": 0.778,
+     "AUROC": 0.996,
+     "average_precision": 0.839
+    },
+    "crack": {
+     "positives": 10,
+     "negatives": 1240,
+     "cutoff": 0.5,
+     "TP": 9,
+     "FP": 1,
+     "FN": 1,
+     "TN": 1239,
+     "sensitivity_recall": 0.9,
+     "specificity": 0.999,
+     "precision": 0.9,
+     "F1": 0.9,
+     "AUROC": 1.0,
+     "average_precision": 0.971
+    },
+    "filling": {
+     "positives": 144,
+     "negatives": 1562,
+     "cutoff": 0.7,
+     "TP": 139,
+     "FP": 34,
+     "FN": 5,
+     "TN": 1528,
+     "sensitivity_recall": 0.965,
+     "specificity": 0.978,
+     "precision": 0.803,
+     "F1": 0.877,
+     "AUROC": 0.994,
+     "average_precision": 0.928
+    },
+    "crown": {
+     "positives": 61,
+     "negatives": 1645,
+     "cutoff": 0.6,
+     "TP": 59,
+     "FP": 3,
+     "FN": 2,
+     "TN": 1642,
+     "sensitivity_recall": 0.967,
+     "specificity": 0.998,
+     "precision": 0.952,
+     "F1": 0.959,
+     "AUROC": 1.0,
+     "average_precision": 0.995
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.905,
+     2449
+    ],
+    "carious teeth flagged (any finding)": [
+     0.828,
+     688
+    ],
+    "cavities flagged (any finding)": [
+     0.974,
+     38
+    ],
+    "fillings named Restored": [
+     0.965,
+     144
+    ],
+    "crowns named Crowned": [
+     0.967,
+     61
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 32,
+     "balanced_accuracy": 1.0,
+     "exact": 1.0,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       20,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       12,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 984,
+     "balanced_accuracy": 0.462,
+     "exact": 0.932,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       901,
+       46,
+       1,
+       0
+      ],
+      [
+       9,
+       13,
+       1,
+       0
+      ],
+      [
+       1,
+       5,
+       3,
+       0
+      ],
+      [
+       0,
+       2,
+       2,
+       0
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.9184,
+   "mean_AUROC": 0.991
+  },
+  "select": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.7,
+     "TP": 319,
+     "FP": 155,
+     "FN": 126,
+     "TN": 2495,
+     "sensitivity_recall": 0.717,
+     "specificity": 0.942,
+     "precision": 0.673,
+     "F1": 0.694,
+     "AUROC": 0.943,
+     "average_precision": 0.782,
+     "sensitivity_at_original_specificity": 0.717
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.8,
+     "TP": 23,
+     "FP": 14,
+     "FN": 2,
+     "TN": 865,
+     "sensitivity_recall": 0.92,
+     "specificity": 0.984,
+     "precision": 0.622,
+     "F1": 0.742,
+     "AUROC": 0.994,
+     "average_precision": 0.859,
+     "sensitivity_at_original_specificity": 0.92
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.5,
+     "TP": 4,
+     "FP": 3,
+     "FN": 3,
+     "TN": 894,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.997,
+     "precision": 0.571,
+     "F1": 0.571,
+     "AUROC": 0.917,
+     "average_precision": 0.587,
+     "sensitivity_at_original_specificity": 0.571
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.7,
+     "TP": 124,
+     "FP": 55,
+     "FN": 69,
+     "TN": 888,
+     "sensitivity_recall": 0.642,
+     "specificity": 0.942,
+     "precision": 0.693,
+     "F1": 0.667,
+     "AUROC": 0.916,
+     "average_precision": 0.755,
+     "sensitivity_at_original_specificity": 0.642
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.6,
+     "TP": 16,
+     "FP": 12,
+     "FN": 8,
+     "TN": 1100,
+     "sensitivity_recall": 0.667,
+     "specificity": 0.989,
+     "precision": 0.571,
+     "F1": 0.615,
+     "AUROC": 0.974,
+     "average_precision": 0.633,
+     "sensitivity_at_original_specificity": 0.708
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.898,
+     1629
+    ],
+    "carious teeth flagged (any finding)": [
+     0.762,
+     445
+    ],
+    "cavities flagged (any finding)": [
+     1.0,
+     25
+    ],
+    "fillings named Restored": [
+     0.606,
+     193
+    ],
+    "crowns named Crowned": [
+     0.667,
+     24
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.606,
+     "exact": 0.862,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       9,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.357,
+     "exact": 0.925,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       659,
+       31,
+       1,
+       0
+      ],
+      [
+       7,
+       9,
+       3,
+       0
+      ],
+      [
+       1,
+       7,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       2,
+       0
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.7232,
+   "mean_AUROC": 0.9488
+  },
+  "test": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.7,
+     "TP": 277,
+     "FP": 102,
+     "FN": 81,
+     "TN": 2016,
+     "sensitivity_recall": 0.774,
+     "specificity": 0.952,
+     "precision": 0.731,
+     "F1": 0.752,
+     "AUROC": 0.961,
+     "average_precision": 0.848,
+     "sensitivity_at_original_specificity": 0.779
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.8,
+     "TP": 11,
+     "FP": 18,
+     "FN": 10,
+     "TN": 786,
+     "sensitivity_recall": 0.524,
+     "specificity": 0.978,
+     "precision": 0.379,
+     "F1": 0.44,
+     "AUROC": 0.944,
+     "average_precision": 0.448,
+     "sensitivity_at_original_specificity": 0.524
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.5,
+     "TP": 3,
+     "FP": 1,
+     "FN": 2,
+     "TN": 819,
+     "sensitivity_recall": 0.6,
+     "specificity": 0.999,
+     "precision": 0.75,
+     "F1": 0.667,
+     "AUROC": 0.957,
+     "average_precision": 0.421,
+     "sensitivity_at_original_specificity": 0.6
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.7,
+     "TP": 35,
+     "FP": 18,
+     "FN": 16,
+     "TN": 569,
+     "sensitivity_recall": 0.686,
+     "specificity": 0.969,
+     "precision": 0.66,
+     "F1": 0.673,
+     "AUROC": 0.965,
+     "average_precision": 0.713,
+     "sensitivity_at_original_specificity": 0.686
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.6,
+     "TP": 7,
+     "FP": 8,
+     "FN": 2,
+     "TN": 621,
+     "sensitivity_recall": 0.778,
+     "specificity": 0.987,
+     "precision": 0.467,
+     "F1": 0.583,
+     "AUROC": 0.989,
+     "average_precision": 0.585,
+     "sensitivity_at_original_specificity": 0.778
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.907,
+     1264
+    ],
+    "carious teeth flagged (any finding)": [
+     0.835,
+     358
+    ],
+    "cavities flagged (any finding)": [
+     0.667,
+     21
+    ],
+    "fillings named Restored": [
+     0.627,
+     51
+    ],
+    "crowns named Crowned": [
+     0.778,
+     9
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.47,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       10,
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.503,
+     "exact": 0.923,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       603,
+       41,
+       0,
+       0
+      ],
+      [
+       6,
+       8,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.603,
+   "mean_AUROC": 0.9632
+  },
+  "cutoffs": {
+   "caries": 0.7,
+   "cavity": 0.8,
+   "filling": 0.7,
+   "crown": 0.6,
+   "crack": 0.5
+  }
+ },
+ "new": {
+  "dev": {
+   "teeth": 4501,
+   "findings": {
+    "caries": {
+     "positives": 688,
+     "negatives": 3813,
+     "cutoff": 0.9,
+     "TP": 460,
+     "FP": 111,
+     "FN": 228,
+     "TN": 3702,
+     "sensitivity_recall": 0.669,
+     "specificity": 0.971,
+     "precision": 0.806,
+     "F1": 0.731,
+     "AUROC": 0.951,
+     "average_precision": 0.828
+    },
+    "cavity": {
+     "positives": 38,
+     "negatives": 1212,
+     "cutoff": 0.43,
+     "TP": 19,
+     "FP": 24,
+     "FN": 19,
+     "TN": 1188,
+     "sensitivity_recall": 0.5,
+     "specificity": 0.98,
+     "precision": 0.442,
+     "F1": 0.469,
+     "AUROC": 0.951,
+     "average_precision": 0.495
+    },
+    "crack": {
+     "positives": 10,
+     "negatives": 1240,
+     "cutoff": 0.7,
+     "TP": 7,
+     "FP": 1,
+     "FN": 3,
+     "TN": 1239,
+     "sensitivity_recall": 0.7,
+     "specificity": 0.999,
+     "precision": 0.875,
+     "F1": 0.778,
+     "AUROC": 0.995,
+     "average_precision": 0.757
+    },
+    "filling": {
+     "positives": 144,
+     "negatives": 1562,
+     "cutoff": 0.36,
+     "TP": 115,
+     "FP": 46,
+     "FN": 29,
+     "TN": 1516,
+     "sensitivity_recall": 0.799,
+     "specificity": 0.971,
+     "precision": 0.714,
+     "F1": 0.754,
+     "AUROC": 0.964,
+     "average_precision": 0.774
+    },
+    "crown": {
+     "positives": 61,
+     "negatives": 1645,
+     "cutoff": 0.05,
+     "TP": 33,
+     "FP": 15,
+     "FN": 28,
+     "TN": 1630,
+     "sensitivity_recall": 0.541,
+     "specificity": 0.991,
+     "precision": 0.688,
+     "F1": 0.606,
+     "AUROC": 0.817,
+     "average_precision": 0.591
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.909,
+     2449
+    ],
+    "carious teeth flagged (any finding)": [
+     0.766,
+     688
+    ],
+    "cavities flagged (any finding)": [
+     0.789,
+     38
+    ],
+    "fillings named Restored": [
+     0.792,
+     144
+    ],
+    "crowns named Crowned": [
+     0.541,
+     61
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 32,
+     "balanced_accuracy": 0.767,
+     "exact": 0.812,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       19,
+       1,
+       0,
+       0
+      ],
+      [
+       4,
+       7,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 984,
+     "balanced_accuracy": 0.68,
+     "exact": 0.97,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       933,
+       14,
+       0,
+       1
+      ],
+      [
+       7,
+       15,
+       1,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.689,
+   "mean_AUROC": 0.9356
+  },
+  "select": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.9,
+     "TP": 275,
+     "FP": 101,
+     "FN": 170,
+     "TN": 2549,
+     "sensitivity_recall": 0.618,
+     "specificity": 0.962,
+     "precision": 0.731,
+     "F1": 0.67,
+     "AUROC": 0.938,
+     "average_precision": 0.767,
+     "sensitivity_at_original_specificity": 0.688
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.43,
+     "TP": 21,
+     "FP": 18,
+     "FN": 4,
+     "TN": 861,
+     "sensitivity_recall": 0.84,
+     "specificity": 0.98,
+     "precision": 0.538,
+     "F1": 0.656,
+     "AUROC": 0.989,
+     "average_precision": 0.721,
+     "sensitivity_at_original_specificity": 0.84
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.7,
+     "TP": 4,
+     "FP": 1,
+     "FN": 3,
+     "TN": 896,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.999,
+     "precision": 0.8,
+     "F1": 0.667,
+     "AUROC": 0.965,
+     "average_precision": 0.712,
+     "sensitivity_at_original_specificity": 0.714
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.36,
+     "TP": 122,
+     "FP": 44,
+     "FN": 71,
+     "TN": 899,
+     "sensitivity_recall": 0.632,
+     "specificity": 0.953,
+     "precision": 0.735,
+     "F1": 0.68,
+     "AUROC": 0.89,
+     "average_precision": 0.738,
+     "sensitivity_at_original_specificity": 0.653
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.05,
+     "TP": 19,
+     "FP": 17,
+     "FN": 5,
+     "TN": 1095,
+     "sensitivity_recall": 0.792,
+     "specificity": 0.985,
+     "precision": 0.528,
+     "F1": 0.633,
+     "AUROC": 0.969,
+     "average_precision": 0.718,
+     "sensitivity_at_original_specificity": 0.792
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.898,
+     1629
+    ],
+    "carious teeth flagged (any finding)": [
+     0.715,
+     445
+    ],
+    "cavities flagged (any finding)": [
+     0.92,
+     25
+    ],
+    "fillings named Restored": [
+     0.606,
+     193
+    ],
+    "crowns named Crowned": [
+     0.792,
+     24
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.712,
+     "exact": 0.828,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       7,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.557,
+     "exact": 0.957,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       679,
+       10,
+       1,
+       1
+      ],
+      [
+       8,
+       7,
+       2,
+       2
+      ],
+      [
+       1,
+       4,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.7312,
+   "mean_AUROC": 0.9502
+  },
+  "test": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.9,
+     "TP": 250,
+     "FP": 60,
+     "FN": 108,
+     "TN": 2058,
+     "sensitivity_recall": 0.698,
+     "specificity": 0.972,
+     "precision": 0.806,
+     "F1": 0.749,
+     "AUROC": 0.963,
+     "average_precision": 0.846,
+     "sensitivity_at_original_specificity": 0.793
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.43,
+     "TP": 12,
+     "FP": 15,
+     "FN": 9,
+     "TN": 789,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.981,
+     "precision": 0.444,
+     "F1": 0.5,
+     "AUROC": 0.956,
+     "average_precision": 0.402,
+     "sensitivity_at_original_specificity": 0.619
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.7,
+     "TP": 2,
+     "FP": 1,
+     "FN": 3,
+     "TN": 819,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.999,
+     "precision": 0.667,
+     "F1": 0.5,
+     "AUROC": 0.891,
+     "average_precision": 0.391,
+     "sensitivity_at_original_specificity": 0.4
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.36,
+     "TP": 37,
+     "FP": 18,
+     "FN": 14,
+     "TN": 569,
+     "sensitivity_recall": 0.725,
+     "specificity": 0.969,
+     "precision": 0.673,
+     "F1": 0.698,
+     "AUROC": 0.944,
+     "average_precision": 0.695,
+     "sensitivity_at_original_specificity": 0.725
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.05,
+     "TP": 7,
+     "FP": 6,
+     "FN": 2,
+     "TN": 623,
+     "sensitivity_recall": 0.778,
+     "specificity": 0.99,
+     "precision": 0.538,
+     "F1": 0.636,
+     "AUROC": 0.948,
+     "average_precision": 0.678,
+     "sensitivity_at_original_specificity": 0.889
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.92,
+     1264
+    ],
+    "carious teeth flagged (any finding)": [
+     0.802,
+     358
+    ],
+    "cavities flagged (any finding)": [
+     0.619,
+     21
+    ],
+    "fillings named Restored": [
+     0.706,
+     51
+    ],
+    "crowns named Crowned": [
+     0.778,
+     9
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.523,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       9,
+       2,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.59,
+     "exact": 0.967,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       634,
+       9,
+       1,
+       0
+      ],
+      [
+       9,
+       4,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.6024,
+   "mean_AUROC": 0.9404
+  },
+  "cutoffs": {
+   "caries": 0.9,
+   "cavity": 0.43,
+   "filling": 0.36,
+   "crown": 0.05,
+   "crack": 0.7
+  }
+ },
+ "average": {
+  "select": {
+   "teeth": 3095,
+   "findings": {
+    "caries": {
+     "positives": 445,
+     "negatives": 2650,
+     "cutoff": 0.737,
+     "TP": 318,
+     "FP": 153,
+     "FN": 127,
+     "TN": 2497,
+     "sensitivity_recall": 0.715,
+     "specificity": 0.942,
+     "precision": 0.675,
+     "F1": 0.694,
+     "AUROC": 0.945,
+     "average_precision": 0.787,
+     "sensitivity_at_original_specificity": 0.715
+    },
+    "cavity": {
+     "positives": 25,
+     "negatives": 879,
+     "cutoff": 0.651,
+     "TP": 21,
+     "FP": 15,
+     "FN": 4,
+     "TN": 864,
+     "sensitivity_recall": 0.84,
+     "specificity": 0.983,
+     "precision": 0.583,
+     "F1": 0.689,
+     "AUROC": 0.993,
+     "average_precision": 0.851,
+     "sensitivity_at_original_specificity": 0.84
+    },
+    "crack": {
+     "positives": 7,
+     "negatives": 897,
+     "cutoff": 0.322,
+     "TP": 4,
+     "FP": 3,
+     "FN": 3,
+     "TN": 894,
+     "sensitivity_recall": 0.571,
+     "specificity": 0.997,
+     "precision": 0.571,
+     "F1": 0.571,
+     "AUROC": 0.945,
+     "average_precision": 0.664,
+     "sensitivity_at_original_specificity": 0.571
+    },
+    "filling": {
+     "positives": 193,
+     "negatives": 943,
+     "cutoff": 0.42,
+     "TP": 131,
+     "FP": 55,
+     "FN": 62,
+     "TN": 888,
+     "sensitivity_recall": 0.679,
+     "specificity": 0.942,
+     "precision": 0.704,
+     "F1": 0.691,
+     "AUROC": 0.917,
+     "average_precision": 0.767,
+     "sensitivity_at_original_specificity": 0.679
+    },
+    "crown": {
+     "positives": 24,
+     "negatives": 1112,
+     "cutoff": 0.304,
+     "TP": 18,
+     "FP": 13,
+     "FN": 6,
+     "TN": 1099,
+     "sensitivity_recall": 0.75,
+     "specificity": 0.988,
+     "precision": 0.581,
+     "F1": 0.655,
+     "AUROC": 0.974,
+     "average_precision": 0.669,
+     "sensitivity_at_original_specificity": 0.75
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.89,
+     1629
+    ],
+    "carious teeth flagged (any finding)": [
+     0.769,
+     445
+    ],
+    "cavities flagged (any finding)": [
+     0.88,
+     25
+    ],
+    "fillings named Restored": [
+     0.648,
+     193
+    ],
+    "crowns named Crowned": [
+     0.75,
+     24
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 29,
+     "balanced_accuracy": 0.712,
+     "exact": 0.828,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       16,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       7,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 722,
+     "balanced_accuracy": 0.557,
+     "exact": 0.957,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       679,
+       10,
+       1,
+       1
+      ],
+      [
+       8,
+       7,
+       2,
+       2
+      ],
+      [
+       1,
+       4,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.7476,
+   "mean_AUROC": 0.9548
+  },
+  "dev": {
+   "teeth": 4501,
+   "findings": {
+    "caries": {
+     "positives": 688,
+     "negatives": 3813,
+     "cutoff": 0.737,
+     "TP": 542,
+     "FP": 178,
+     "FN": 146,
+     "TN": 3635,
+     "sensitivity_recall": 0.788,
+     "specificity": 0.953,
+     "precision": 0.753,
+     "F1": 0.77,
+     "AUROC": 0.962,
+     "average_precision": 0.857
+    },
+    "cavity": {
+     "positives": 38,
+     "negatives": 1212,
+     "cutoff": 0.651,
+     "TP": 19,
+     "FP": 19,
+     "FN": 19,
+     "TN": 1193,
+     "sensitivity_recall": 0.5,
+     "specificity": 0.984,
+     "precision": 0.5,
+     "F1": 0.5,
+     "AUROC": 0.987,
+     "average_precision": 0.687
+    },
+    "crack": {
+     "positives": 10,
+     "negatives": 1240,
+     "cutoff": 0.322,
+     "TP": 9,
+     "FP": 4,
+     "FN": 1,
+     "TN": 1236,
+     "sensitivity_recall": 0.9,
+     "specificity": 0.997,
+     "precision": 0.692,
+     "F1": 0.783,
+     "AUROC": 0.999,
+     "average_precision": 0.93
+    },
+    "filling": {
+     "positives": 144,
+     "negatives": 1562,
+     "cutoff": 0.42,
+     "TP": 137,
+     "FP": 50,
+     "FN": 7,
+     "TN": 1512,
+     "sensitivity_recall": 0.951,
+     "specificity": 0.968,
+     "precision": 0.733,
+     "F1": 0.828,
+     "AUROC": 0.989,
+     "average_precision": 0.88
+    },
+    "crown": {
+     "positives": 61,
+     "negatives": 1645,
+     "cutoff": 0.304,
+     "TP": 59,
+     "FP": 5,
+     "FN": 2,
+     "TN": 1640,
+     "sensitivity_recall": 0.967,
+     "specificity": 0.997,
+     "precision": 0.922,
+     "F1": 0.944,
+     "AUROC": 0.998,
+     "average_precision": 0.949
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.897,
+     2449
+    ],
+    "carious teeth flagged (any finding)": [
+     0.833,
+     688
+    ],
+    "cavities flagged (any finding)": [
+     0.816,
+     38
+    ],
+    "fillings named Restored": [
+     0.951,
+     144
+    ],
+    "crowns named Crowned": [
+     0.967,
+     61
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 32,
+     "balanced_accuracy": 0.767,
+     "exact": 0.812,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       19,
+       1,
+       0,
+       0
+      ],
+      [
+       4,
+       7,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 984,
+     "balanced_accuracy": 0.68,
+     "exact": 0.97,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       933,
+       14,
+       0,
+       1
+      ],
+      [
+       7,
+       15,
+       1,
+       0
+      ],
+      [
+       3,
+       3,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.8606,
+   "mean_AUROC": 0.987
+  },
+  "test": {
+   "teeth": 2476,
+   "findings": {
+    "caries": {
+     "positives": 358,
+     "negatives": 2118,
+     "cutoff": 0.737,
+     "TP": 288,
+     "FP": 93,
+     "FN": 70,
+     "TN": 2025,
+     "sensitivity_recall": 0.804,
+     "specificity": 0.956,
+     "precision": 0.756,
+     "F1": 0.779,
+     "AUROC": 0.965,
+     "average_precision": 0.86,
+     "sensitivity_at_original_specificity": 0.821
+    },
+    "cavity": {
+     "positives": 21,
+     "negatives": 804,
+     "cutoff": 0.651,
+     "TP": 11,
+     "FP": 12,
+     "FN": 10,
+     "TN": 792,
+     "sensitivity_recall": 0.524,
+     "specificity": 0.985,
+     "precision": 0.478,
+     "F1": 0.5,
+     "AUROC": 0.947,
+     "average_precision": 0.485,
+     "sensitivity_at_original_specificity": 0.571
+    },
+    "crack": {
+     "positives": 5,
+     "negatives": 820,
+     "cutoff": 0.322,
+     "TP": 2,
+     "FP": 1,
+     "FN": 3,
+     "TN": 819,
+     "sensitivity_recall": 0.4,
+     "specificity": 0.999,
+     "precision": 0.667,
+     "F1": 0.5,
+     "AUROC": 0.946,
+     "average_precision": 0.411,
+     "sensitivity_at_original_specificity": 0.4
+    },
+    "filling": {
+     "positives": 51,
+     "negatives": 587,
+     "cutoff": 0.42,
+     "TP": 39,
+     "FP": 23,
+     "FN": 12,
+     "TN": 564,
+     "sensitivity_recall": 0.765,
+     "specificity": 0.961,
+     "precision": 0.629,
+     "F1": 0.69,
+     "AUROC": 0.968,
+     "average_precision": 0.74,
+     "sensitivity_at_original_specificity": 0.706
+    },
+    "crown": {
+     "positives": 9,
+     "negatives": 629,
+     "cutoff": 0.304,
+     "TP": 7,
+     "FP": 8,
+     "FN": 2,
+     "TN": 621,
+     "sensitivity_recall": 0.778,
+     "specificity": 0.987,
+     "precision": 0.467,
+     "F1": 0.583,
+     "AUROC": 0.99,
+     "average_precision": 0.612,
+     "sensitivity_at_original_specificity": 0.778
+    }
+   },
+   "tooth_status": {
+    "sound teeth read as Sound": [
+     0.912,
+     1264
+    ],
+    "carious teeth flagged (any finding)": [
+     0.86,
+     358
+    ],
+    "cavities flagged (any finding)": [
+     0.667,
+     21
+    ],
+    "fillings named Restored": [
+     0.725,
+     51
+    ],
+    "crowns named Crowned": [
+     0.778,
+     9
+    ]
+   },
+   "remaining_structure": {
+    "hand_graded_teeth": {
+     "teeth": 16,
+     "balanced_accuracy": 0.523,
+     "exact": 0.75,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       9,
+       2,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "computed_graded_teeth": {
+     "teeth": 662,
+     "balanced_accuracy": 0.59,
+     "exact": 0.967,
+     "classes": [
+      "High",
+      "Medium",
+      "Low",
+      "Very low"
+     ],
+     "confusion_rows_true_cols_predicted": [
+      [
+       634,
+       9,
+       1,
+       0
+      ],
+      [
+       9,
+       4,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "mean_average_precision": 0.6216,
+   "mean_AUROC": 0.9632
+  },
+  "cutoffs": {
+   "caries": 0.737,
+   "cavity": 0.651,
+   "filling": 0.42,
+   "crown": 0.304,
+   "crack": 0.322
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "head": [
+  "Photographs",
+  "Photos",
+  "Visible teeth",
+  "Found, before → after",
+  "Numbered right, before → after",
+  "Wrong number, after",
+  "Left and right exchanged, after",
+  "Box without a tooth, after"
+ ],
+ "rows": [
+  [
+   "Adult teeth",
+   80,
+   1045,
+   "60.8 % → 91.0 %",
+   "35.9 % → 75.3 %",
+   "130, 104 of them marked as uncertain",
+   34,
+   24
+  ],
+  [
+   "Milk teeth or both kinds",
+   15,
+   181,
+   "69.1 % → 94.5 %",
+   "40.9 % → 49.7 %",
+   "81, 53 of them marked as uncertain",
+   0,
+   0
+  ],
+  [
+   "All",
+   95,
+   1226,
+   "62.0 % → 91.5 %",
+   "36.6 % → 71.5 %",
+   "211, 157 of them marked as uncertain",
+   34,
+   24
+  ]
+ ],
+ "note": "95 photographs from Wikimedia Commons, chosen from 165 downloaded ones before the app had seen any of them, and run once. No rule and no model was changed afterwards. None of them is in the training data (compared with 20,877 training pictures). The teeth were judged by eye on enlarged pictures, not by a dentist, so single teeth may be judged wrongly; 33 teeth whose number cannot be told from the photograph are left out. Adult photographs and photographs with milk teeth are counted apart: the app knows no milk tooth numbers, and a milk tooth counted as right when it got the number of the permanent tooth at its place. The old app was compared with the same readings; teeth that only the old app found are not credited to it (it drew 49 boxes at other places), so its share could be up to 4 points higher. \"Left and right exchanged\" are two side photographs; the app asked for a check of the sides in both. Of 9 missing teeth offered, 2 were right and 7 wrong; at least 5 visible gaps were not offered. 20 photographs had no fault and 18 had one or two. Two photographs of a mouth from the side gave no tooth at all. The usual faults: one tooth skipped, so that all teeth behind it are one number off; lower front teeth photographed from the tongue side called upper teeth; the second jaw overlooked when one jaw fills the photograph; photographs of one or two teeth alone. Another 66 internet photographs were looked at while the rules were made. They are not counted here, because the rules were made with them in view."
+}

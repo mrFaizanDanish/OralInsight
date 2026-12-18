@@ -1,0 +1,61 @@
+{
+ "app": "OralInsight_final_build",
+ "whole_app": true,
+ "detector": "the app's own",
+ "every": 1,
+ "device": "cuda",
+ "scores": {
+  "tune": {
+   "clean": {
+    "found_and_numbered_right_%": 96.08,
+    "found_%": 98.82,
+    "numbered_right_of_found_%": 97.22,
+    "found_by_place_%": 98.95,
+    "right_by_place_%": 96.15,
+    "photos": 215,
+    "photos_without_any_tooth": 0,
+    "teeth": 3822,
+    "found": 3777,
+    "right": 3672,
+    "off_by_one": 103,
+    "wrong_side_same_tooth": 0,
+    "wrong_arch": 0,
+    "other_wrong": 2,
+    "false_boxes": 57,
+    "real_gaps": 11,
+    "missed_gaps": 4,
+    "offered_gaps": 9,
+    "right_number_gaps": 8,
+    "false_gaps": 1,
+    "sides_uncertain": 86
+   }
+  },
+  "test": {
+   "clean": {
+    "found_and_numbered_right_%": 92.3,
+    "found_%": 99.14,
+    "numbered_right_of_found_%": 93.1,
+    "found_by_place_%": 99.26,
+    "right_by_place_%": 92.4,
+    "photos": 240,
+    "photos_without_any_tooth": 0,
+    "teeth": 4208,
+    "found": 4172,
+    "right": 3884,
+    "off_by_one": 219,
+    "wrong_side_same_tooth": 60,
+    "wrong_arch": 3,
+    "other_wrong": 6,
+    "false_boxes": 80,
+    "real_gaps": 16,
+    "missed_gaps": 6,
+    "offered_gaps": 27,
+    "right_number_gaps": 15,
+    "false_gaps": 13,
+    "sides_uncertain": 95
+   }
+  }
+ },
+ "labels": "IOP-Compass, 91 held-out patients (datasets/teeth_iop_seg, val)",
+ "seconds": 95
+}

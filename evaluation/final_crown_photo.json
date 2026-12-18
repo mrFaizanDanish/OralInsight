@@ -1,0 +1,83 @@
+{
+ "head": [
+  "Tooth, after (left to right in the photo)",
+  "Number before",
+  "Finding before",
+  "Finding after"
+ ],
+ "rows": [
+  [
+   "47",
+   "37",
+   "crowned",
+   "crowned"
+  ],
+  [
+   "46",
+   "36",
+   "crowned",
+   "crowned"
+  ],
+  [
+   "45",
+   "35",
+   "filled",
+   "sound"
+  ],
+  [
+   "44",
+   "34",
+   "decayed",
+   "sound"
+  ],
+  [
+   "43",
+   "33",
+   "sound",
+   "sound"
+  ],
+  [
+   "42",
+   "32",
+   "decayed",
+   "sound"
+  ],
+  [
+   "41",
+   "31",
+   "decayed",
+   "decayed"
+  ],
+  [
+   "31",
+   "41",
+   "decayed",
+   "decayed"
+  ],
+  [
+   "32",
+   "42",
+   "decayed",
+   "decayed"
+  ],
+  [
+   "33",
+   "43",
+   "sound",
+   "sound"
+  ],
+  [
+   "34",
+   "44",
+   "decayed",
+   "sound"
+  ],
+  [
+   "37",
+   "47",
+   "decayed",
+   "decayed"
+  ]
+ ],
+ "note": "Teeth called decayed: 7 before, 4 after. Missing teeth: 45, 46 before, 35, 36 after. The photo was taken in a mouth mirror, as the mirror edge and the real teeth below it show, so version 2 had left and right exchanged. Three of the four teeth still called decayed are lower front teeth (31, 32, 41) that look strongly worn rather than decayed. No dentist has examined this photo for the project, so the table shows a change and not an accuracy."
+}

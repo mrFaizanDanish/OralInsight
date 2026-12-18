@@ -1,0 +1,28 @@
+{
+ "rule": "A tooth flagged for both a filling and decay is named after the clearer finding (before: always Restored). Chosen on the select patients.",
+ "select": {
+  "before": {
+   "filling_only_named_Restored": "76/124",
+   "caries_only_named_Carious": "47/138",
+   "both_named_Carious": "9/66"
+  },
+  "after": {
+   "filling_only_named_Restored": "75/124",
+   "caries_only_named_Carious": "54/138",
+   "both_named_Carious": "14/66"
+  }
+ },
+ "test": {
+  "before": {
+   "filling_only_named_Restored": "19/30",
+   "caries_only_named_Carious": "42/81",
+   "both_named_Carious": "1/20"
+  },
+  "after": {
+   "filling_only_named_Restored": "16/30",
+   "caries_only_named_Carious": "46/81",
+   "both_named_Carious": "5/20"
+  }
+ },
+ "note": "AlphaDent teeth only (the only source with both labels). The tooth-status table in section 2 was measured with the earlier rule."
+}

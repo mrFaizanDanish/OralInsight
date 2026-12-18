@@ -1,0 +1,40 @@
+{
+ "head": [
+  "Measured",
+  "Result",
+  "Limit in the task"
+ ],
+ "rows": [
+  [
+   "One photo, middle value",
+   "2.9 s",
+   "15 s"
+  ],
+  [
+   "One photo, slowest",
+   "5.0 s (28 teeth)",
+   "15 s"
+  ],
+  [
+   "Photos over 15 s",
+   "0 of 69",
+   "0"
+  ],
+  [
+   "Start of the app until all models are loaded",
+   "6.1 s",
+   ""
+  ],
+  [
+   "Largest memory use",
+   "2.11 GB",
+   "3 GB"
+  ],
+  [
+   "Largest model file",
+   "86.6 MB (photo_model.pt)",
+   "100 MB"
+  ]
+ ],
+ "note": "AMD Ryzen 5 7600 limited to four of its six cores, no graphics card, 69 photos, whole analysis from the file to the findings of every tooth. An older processor is slower. Files: tooth_detector.pt 45.3 MB, tooth_lesion_model.pt 43.3 MB, tooth_lesion_model_2.pt 40.9 MB, photo_model.pt 86.6 MB."
+}
