@@ -1,4 +1,4 @@
-# Oral Insight — technical documentation
+# Oral Insight: technical documentation
 
 This document describes every part of the project: what each AI module does, what each script is
 for and how to run it, how the data is split, and where everything came from.
@@ -79,7 +79,7 @@ photo ──► open_photo(): turn upright, 8-bit colour, limit the size, refuse
 
 ## 3. AI modules
 
-### 3.1 Tooth detector — `models/tooth_detector.pt`
+### 3.1 Tooth detector: `models/tooth_detector.pt`
 
 | | |
 |---|---|
@@ -102,7 +102,7 @@ Three things differ from the detector of version 2:
 - **One rule for left and right.** The patient's right side is on the left of the picture in all training photos
   (`training/build_one_direction.py`). The helper in 3.6 recognises photos that were stored the other way round.
 
-### 3.2 Findings models — `models/tooth_lesion_model.pt` and `models/tooth_lesion_model_2.pt`
+### 3.2 Findings models: `models/tooth_lesion_model.pt` and `models/tooth_lesion_model_2.pt`
 
 | | |
 |---|---|
@@ -129,7 +129,7 @@ decided (`REPORT.md`, section 4). When `lesion_stacker.pkl` says `ensemble: Fals
 the other sources "crowned". The last layer of the crown score was fitted again with those teeth as assumed crown-free
 teeth; now it is 0.4% (select patients). `use_lesion_model.py` does this; both files carry the mark `crown_head_refit: True`.
 
-### 3.3 Finding rules and cut-offs — `models/lesion_stacker.pkl`
+### 3.3 Finding rules and cut-offs: `models/lesion_stacker.pkl`
 
 | | |
 |---|---|
@@ -142,7 +142,7 @@ Each cut-off is the one with the best F1 on the dev patients that flags at most 
 caries it must also flag at most 3% of the worn teeth without decay. The crown cut-off comes from the select patients.
 A stricter cut-off gives fewer false alarms and misses more: `REPORT.md`, section 4, shows both sides.
 
-### 3.4 Statistical recommender — `recommender.pkl`
+### 3.4 Statistical recommender: `recommender.pkl`
 
 | | |
 |---|---|
@@ -155,7 +155,7 @@ A stricter cut-off gives fewer false alarms and misses more: `REPORT.md`, sectio
 It does not choose the plan. The plan comes from the written rules in `treatment_rules.py`; the
 recommender is trained mostly on computer-made labels, so the rules take precedence.
 
-### 3.5 Whole-photo fallback — `photo_model.pt`
+### 3.5 Whole-photo fallback: `photo_model.pt`
 
 | | |
 |---|---|
@@ -164,7 +164,7 @@ recommender is trained mostly on computer-made labels, so the rules take precede
 | Status | The student's original model. Retrained with the same recipe, it was right more often on held-out photos with computer-made labels (62.0% against 59.6%, mean of the nine findings) but not on the 20 dentist cases (40.1% for both). That is no clear gain, so the original stays. It is weak and only a fallback |
 | Built by | `train_photo_model.py` |
 
-### 3.6 Left/right helper — `models/side_view.npz`
+### 3.6 Left/right helper: `models/side_view.npz`
 
 | | |
 |---|---|
@@ -294,7 +294,7 @@ use it at the same time.
 
 | Script | Role | Writes |
 |---|---|---|
-| `common.py` | Shared paths, device, and the patient split functions | — |
+| `common.py` | Shared paths, device, and the patient split functions | - |
 | `data_audit.py` | Finds unreadable files, exact duplicates, patients on both sides of a split, label problems | `training_runs/data_audit.json` |
 | `build_iop_seg.py` | Detector photos from the official IOP-Compass release, with tooth outlines | `datasets/teeth_iop_seg/` |
 | `build_fdi_photos.py` | Second set of numbered photos (Intraoral Tooth Numbering FDI); copies of one photo stay in one part | `datasets/teeth_fdi_photos/` |
@@ -302,8 +302,8 @@ use it at the same time.
 | `build_extra_crops.py` | Cuts the DentalAI teeth the first build missed; computes a structure grade from the outlines | `labels_extra.csv`, `labels_remaining_computed.csv` |
 | `build_zenodo_negatives.py` | Adds teeth from Zenodo photos with no decay marks as decay-free examples | `labels_zenodo_neg.csv` |
 | `build_wear_labels.py` | Marks the AlphaDent close-ups that show wear, so that wear is not learned as decay | `labels_wear.csv` |
-| `lesion_data.py` | Loads the table of close-ups, gives each a role, removes leaks and duplicates | — |
-| `bad_photos.py` | Photo faults made on purpose, and mirroring with the tooth numbers exchanged | — |
+| `lesion_data.py` | Loads the table of close-ups, gives each a role, removes leaks and duplicates | - |
+| `bad_photos.py` | Photo faults made on purpose, and mirroring with the tooth numbers exchanged | - |
 
 ### 5.5 Training and choosing the models (`training/`)
 
@@ -422,7 +422,7 @@ A new model replaces the one in the app only when it does better on patients it 
 | Crown refit | Kept if it at least halves the share of other-source teeth called crowned and loses no more than 0.02 average precision on AlphaDent teeth | `refit_crown_head.py` |
 | Left/right helper | Chosen on the tune photos and on internet photos that had already been seen | `REPORT.md`, sections 1 and 7 |
 | Status rule | Unchanged from the version before, chosen there on the select patients | `evaluation/status_rule.json` |
-| Photo model | Original kept: the retrain was not shown to be better | — |
+| Photo model | Original kept: the retrain was not shown to be better | - |
 | Published tooth models | Two that can be downloaded freely were run on the same held-out photos; both numbered far fewer teeth right | `REPORT.md`, section 7 |
 
 The originals are kept under `OralInsight_archive/models/*_original.*`.
@@ -541,7 +541,7 @@ A training that was interrupted goes on from its last finished pass when the sam
 | Annotated intraoral image dataset for dental caries detection | https://zenodo.org/records/14827784 | CC BY 4.0 |
 | Intraoral Tooth Numbering FDI (Roboflow) | https://huggingface.co/datasets/Frallex/FDI_Intraoral | CC BY 4.0 |
 | DentalAI (Dataset Ninja) | https://datasetninja.com/dentalai | CC BY 4.0 |
-| AlphaDent | https://github.com/ZFTurbo/AlphaDent — paper: https://arxiv.org/abs/2507.22512 | Apache 2.0 |
+| AlphaDent | https://github.com/ZFTurbo/AlphaDent, paper: https://arxiv.org/abs/2507.22512 | Apache 2.0 |
 
 Citation instructions for IOP-Compass: https://ditto.ing.unimore.it/iop-compass/cite/
 
